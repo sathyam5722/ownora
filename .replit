@@ -1,0 +1,16 @@
+modules = ["nodejs-22"]
+run = "npm install && npm start"
+entrypoint = "src/server.js"
+
+[env]
+PORT = "4000"
+NODE_ENV = "production"
+
+[[ports]]
+localPort = 4000
+externalPort = 80
+
+[deployment]
+deploymentTarget = "autoscale"
+build = ["npm", "install", "--omit=dev"]
+run = ["npm", "start"]

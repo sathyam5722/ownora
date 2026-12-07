@@ -1,0 +1,2129 @@
+{
+ "brands": {
+  "apple": {
+   "image": "/img/brands/apple.png",
+   "credit": {
+    "file": "File:Apple logo black.svg",
+    "source": "https://commons.wikimedia.org/wiki/File:Apple_logo_black.svg",
+    "author": "Original: Rob Janoff",
+    "license": "Public domain"
+   }
+  },
+  "samsung": {
+   "image": "/img/brands/samsung.png",
+   "credit": {
+    "file": "File:Samsung wordmark.svg",
+    "source": "https://commons.wikimedia.org/wiki/File:Samsung_wordmark.svg",
+    "author": "Samsung",
+    "license": "Public domain"
+   }
+  },
+  "xiaomi": {
+   "image": "/img/brands/xiaomi.png",
+   "credit": {
+    "file": "File:Xiaomi logo (2021-).svg",
+    "source": "https://commons.wikimedia.org/wiki/File:Xiaomi_logo_(2021-).svg",
+    "author": "Xiaomi",
+    "license": "Public domain"
+   }
+  },
+  "oneplus": {
+   "image": "/img/brands/oneplus.png",
+   "credit": {
+    "file": "File:OP LU Reg 1L RGB red copy-01.svg",
+    "source": "https://commons.wikimedia.org/wiki/File:OP_LU_Reg_1L_RGB_red_copy-01.svg",
+    "author": "OnePlus",
+    "license": "Public domain"
+   }
+  },
+  "realme": {
+   "image": "/img/brands/realme.png",
+   "credit": {
+    "file": "File:Realme logo SVG.svg",
+    "source": "https://commons.wikimedia.org/wiki/File:Realme_logo_SVG.svg",
+    "author": "Realme Chongqing Mobile Telecommunications Corp., Ltd.",
+    "license": "Public domain"
+   }
+  },
+  "vivo": {
+   "image": "/img/brands/vivo.png",
+   "credit": {
+    "file": "File:Vivo Logo.svg",
+    "source": "https://commons.wikimedia.org/wiki/File:Vivo_Logo.svg",
+    "author": "NightFighter",
+    "license": "Public domain"
+   }
+  },
+  "oppo": {
+   "image": "/img/brands/oppo.png",
+   "credit": {
+    "file": "File:OPPO LOGO 2019.svg",
+    "source": "https://commons.wikimedia.org/wiki/File:OPPO_LOGO_2019.svg",
+    "author": "Guandong Oppo Mobile Telecommunications Corp,. Ltd. Converted to SVG by User:Sushant savla as per request Commons:Graphic Lab/Illustration workshop#Realme and O",
+    "license": "Public domain"
+   }
+  },
+  "iqoo": {
+   "image": "/img/brands/iqoo.png",
+   "credit": {
+    "file": "File:IQOO logo.svg",
+    "source": "https://commons.wikimedia.org/wiki/File:IQOO_logo.svg",
+    "author": "iQOO",
+    "license": "Public domain"
+   }
+  },
+  "google": {
+   "image": "/img/brands/google.png",
+   "credit": {
+    "file": "File:Google 2026 logo.svg",
+    "source": "https://commons.wikimedia.org/wiki/File:Google_2026_logo.svg",
+    "author": "Google LLC",
+    "license": "Public domain"
+   }
+  },
+  "nothing": {
+   "image": "/img/brands/nothing.png",
+   "credit": {
+    "file": "File:Nothing.svg",
+    "source": "https://commons.wikimedia.org/wiki/File:Nothing.svg",
+    "author": "Unknown",
+    "license": "Public domain"
+   }
+  },
+  "motorola": {
+   "image": "/img/brands/motorola.png",
+   "credit": {
+    "file": "File:Motorola new logo.svg",
+    "source": "https://commons.wikimedia.org/wiki/File:Motorola_new_logo.svg",
+    "author": "Motorola Mobility (Lenovo)",
+    "license": "Public domain"
+   }
+  },
+  "infinix": {
+   "image": "/img/brands/infinix.png",
+   "credit": {
+    "file": "File:Infinix logo.svg",
+    "source": "https://commons.wikimedia.org/wiki/File:Infinix_logo.svg",
+    "author": "Infinix Mobile",
+    "license": "Public domain"
+   }
+  },
+  "lava": {
+   "image": "/img/brands/lava.png",
+   "credit": {
+    "file": "File:Lava International.svg",
+    "source": "https://commons.wikimedia.org/wiki/File:Lava_International.svg",
+    "author": "Lava International",
+    "license": "Public domain"
+   }
+  },
+  "lenovo": {
+   "image": "/img/brands/lenovo.png",
+   "credit": {
+    "file": "File:Lenovo logo (2015 onwards) 2.svg",
+    "source": "https://commons.wikimedia.org/wiki/File:Lenovo_logo_(2015_onwards)_2.svg",
+    "author": "Lenovo Group",
+    "license": "Public domain"
+   }
+  },
+  "dell": {
+   "image": "/img/brands/dell.png",
+   "credit": {
+    "file": "File:Dell logo 2016.svg",
+    "source": "https://commons.wikimedia.org/wiki/File:Dell_logo_2016.svg",
+    "author": "Brand Union Studio (NY)[1]",
+    "license": "Public domain"
+   }
+  },
+  "hp": {
+   "image": "/img/brands/hp.png",
+   "credit": {
+    "file": "File:HP logo 2025.svg",
+    "source": "https://commons.wikimedia.org/wiki/File:HP_logo_2025.svg",
+    "author": "HP Inc.",
+    "license": "Public domain"
+   }
+  },
+  "asus": {
+   "image": "/img/brands/asus.png",
+   "credit": {
+    "file": "File:Asus 31 Years.svg",
+    "source": "https://commons.wikimedia.org/wiki/File:Asus_31_Years.svg",
+    "author": "Asus, extracted by 17jiangz1",
+    "license": "Public domain"
+   }
+  },
+  "acer": {
+   "image": "/img/brands/acer.png",
+   "credit": {
+    "file": "File:Acer Group 2012.svg",
+    "source": "https://commons.wikimedia.org/wiki/File:Acer_Group_2012.svg",
+    "author": "Acer Group",
+    "license": "Public domain"
+   }
+  },
+  "msi": {
+   "image": "/img/brands/msi.png",
+   "credit": {
+    "source": "https://in.msi.com/",
+    "author": "MSI",
+    "license": "Trademark of MSI (site icon, used descriptively)"
+   }
+  },
+  "microsoft": {
+   "image": "/img/brands/microsoft.png",
+   "credit": {
+    "file": "File:Microsoft logo (2012).svg",
+    "source": "https://commons.wikimedia.org/wiki/File:Microsoft_logo_(2012).svg",
+    "author": "Microsoft Corporation — Jason Wells",
+    "license": "Public domain"
+   }
+  },
+  "sony": {
+   "image": "/img/brands/sony.png",
+   "credit": {
+    "file": "File:Sony Group logo.svg",
+    "source": "https://commons.wikimedia.org/wiki/File:Sony_Group_logo.svg",
+    "author": "Sony Group Corporation",
+    "license": "Public domain"
+   }
+  },
+  "lg": {
+   "image": "/img/brands/lg.png",
+   "credit": {
+    "file": "File:LG Electronics logo 2015 (english).svg",
+    "source": "https://commons.wikimedia.org/wiki/File:LG_Electronics_logo_2015_(english).svg",
+    "author": "LG Electronics",
+    "license": "Public domain"
+   }
+  },
+  "panasonic": {
+   "image": "/img/brands/panasonic.png",
+   "credit": {
+    "file": "File:Panasonic Group logo.svg",
+    "source": "https://commons.wikimedia.org/wiki/File:Panasonic_Group_logo.svg",
+    "author": "Panasonic Holdings Corporation",
+    "license": "Public domain"
+   }
+  },
+  "philips": {
+   "image": "/img/brands/philips.png",
+   "credit": {
+    "file": "File:Philips shield (2013).svg",
+    "source": "https://commons.wikimedia.org/wiki/File:Philips_shield_(2013).svg",
+    "author": "Koninklijke Philips N.V.",
+    "license": "Public domain"
+   }
+  },
+  "tcl": {
+   "image": "/img/brands/tcl.png",
+   "credit": {
+    "file": "File:Logo of the TCL Corporation.svg",
+    "source": "https://commons.wikimedia.org/wiki/File:Logo_of_the_TCL_Corporation.svg",
+    "author": "TCL Electronics",
+    "license": "Public domain"
+   }
+  },
+  "hisense": {
+   "image": "/img/brands/hisense.png",
+   "credit": {
+    "file": "File:Hisense.svg",
+    "source": "https://commons.wikimedia.org/wiki/File:Hisense.svg",
+    "author": "HisenseHVAC",
+    "license": "Public domain"
+   }
+  },
+  "bose": {
+   "image": "/img/brands/bose.png",
+   "credit": {
+    "file": "File:Bose logo.svg",
+    "source": "https://commons.wikimedia.org/wiki/File:Bose_logo.svg",
+    "author": "The original uploader was Vargklo at English Wikipedia.",
+    "license": "Public domain"
+   }
+  },
+  "jbl": {
+   "image": "/img/brands/jbl.png",
+   "credit": {
+    "file": "File:JBL logo.svg",
+    "source": "https://commons.wikimedia.org/wiki/File:JBL_logo.svg",
+    "author": "JBL",
+    "license": "Public domain"
+   }
+  },
+  "noise": {
+   "image": "/img/brands/noise.png",
+   "credit": {
+    "source": "https://www.gonoise.com/",
+    "author": "Noise",
+    "license": "Trademark of Noise (site icon, used descriptively)"
+   }
+  },
+  "sennheiser": {
+   "image": "/img/brands/sennheiser.png",
+   "credit": {
+    "file": "File:Sennheiser logo (2019).svg",
+    "source": "https://commons.wikimedia.org/wiki/File:Sennheiser_logo_(2019).svg",
+    "author": "Sennheiser",
+    "license": "Public domain"
+   }
+  },
+  "canon": {
+   "image": "/img/brands/canon.png",
+   "credit": {
+    "file": "File:Canon wordmark.svg",
+    "source": "https://commons.wikimedia.org/wiki/File:Canon_wordmark.svg",
+    "author": "Unknown",
+    "license": "Public domain"
+   }
+  },
+  "nikon": {
+   "image": "/img/brands/nikon.png",
+   "credit": {
+    "file": "File:Nikon Logo.svg",
+    "source": "https://commons.wikimedia.org/wiki/File:Nikon_Logo.svg",
+    "author": "Nikon Corporation",
+    "license": "Public domain"
+   }
+  },
+  "gopro": {
+   "image": "/img/brands/gopro.png",
+   "credit": {
+    "file": "File:GoPro logo light.svg",
+    "source": "https://commons.wikimedia.org/wiki/File:GoPro_logo_light.svg",
+    "author": "GoPro Inc.",
+    "license": "Public domain"
+   }
+  },
+  "epson": {
+   "image": "/img/brands/epson.png",
+   "credit": {
+    "file": "File:Epson logo.svg",
+    "source": "https://commons.wikimedia.org/wiki/File:Epson_logo.svg",
+    "author": "Unknown",
+    "license": "Public domain"
+   }
+  },
+  "brother": {
+   "image": "/img/brands/brother.png",
+   "credit": {
+    "file": "File:Brother logo.svg",
+    "source": "https://commons.wikimedia.org/wiki/File:Brother_logo.svg",
+    "author": "Mahdiour",
+    "license": "Public domain"
+   }
+  },
+  "tplink": {
+   "image": "/img/brands/tplink.png",
+   "credit": {
+    "file": "File:TPLINK Logo 2.svg",
+    "source": "https://commons.wikimedia.org/wiki/File:TPLINK_Logo_2.svg",
+    "author": "TP-LINK",
+    "license": "Public domain"
+   }
+  },
+  "dlink": {
+   "image": "/img/brands/dlink.png",
+   "credit": {
+    "file": "File:D-Link Logo Blue strap.svg",
+    "source": "https://commons.wikimedia.org/wiki/File:D-Link_Logo_Blue_strap.svg",
+    "author": "D-Link",
+    "license": "Public domain"
+   }
+  },
+  "ambrane": {
+   "image": "/img/brands/ambrane.png",
+   "credit": {
+    "source": "https://www.ambraneindia.com/",
+    "author": "Ambrane",
+    "license": "Trademark of Ambrane (site icon, used descriptively)"
+   }
+  },
+  "garmin": {
+   "image": "/img/brands/garmin.png",
+   "credit": {
+    "file": "File:Garmin logo 2006.svg",
+    "source": "https://commons.wikimedia.org/wiki/File:Garmin_logo_2006.svg",
+    "author": "Unknown authorUnknown author",
+    "license": "Public domain"
+   }
+  },
+  "nintendo": {
+   "image": "/img/brands/nintendo.png",
+   "credit": {
+    "file": "File:Nintendo.svg",
+    "source": "https://commons.wikimedia.org/wiki/File:Nintendo.svg",
+    "author": "Nintendo",
+    "license": "Public domain"
+   }
+  },
+  "whirlpool": {
+   "image": "/img/brands/whirlpool.png",
+   "credit": {
+    "file": "File:Whirlpool Corporation Logo (as of 2017).svg",
+    "source": "https://commons.wikimedia.org/wiki/File:Whirlpool_Corporation_Logo_(as_of_2017).svg",
+    "author": "Whirlpool Corporation",
+    "license": "Public domain"
+   }
+  },
+  "voltas": {
+   "image": "/img/brands/voltas.png",
+   "credit": {
+    "file": "File:Voltas-Limited-Logo.png",
+    "source": "https://commons.wikimedia.org/wiki/File:Voltas-Limited-Logo.png",
+    "author": "Voltas",
+    "license": "Public domain"
+   }
+  },
+  "daikin": {
+   "image": "/img/brands/daikin.png",
+   "credit": {
+    "file": "File:DAIKIN logo.svg",
+    "source": "https://commons.wikimedia.org/wiki/File:DAIKIN_logo.svg",
+    "author": "Daikin Industries",
+    "license": "Public domain"
+   }
+  },
+  "bluestar": {
+   "image": "/img/brands/bluestar.png",
+   "credit": {
+    "source": "https://www.bluestarindia.com/",
+    "author": "Blue Star",
+    "license": "Trademark of Blue Star (site icon, used descriptively)"
+   }
+  },
+  "haier": {
+   "image": "/img/brands/haier.png",
+   "credit": {
+    "file": "File:Haier logo.svg",
+    "source": "https://commons.wikimedia.org/wiki/File:Haier_logo.svg",
+    "author": "Haier",
+    "license": "Public domain"
+   }
+  },
+  "godrej": {
+   "image": "/img/brands/godrej.png",
+   "credit": {
+    "file": "File:Godrej Logo.svg",
+    "source": "https://commons.wikimedia.org/wiki/File:Godrej_Logo.svg",
+    "author": "Globus",
+    "license": "Public domain"
+   }
+  },
+  "carrier": {
+   "image": "/img/brands/carrier.png",
+   "credit": {
+    "file": "File:Logo of the Carrier Corporation.svg",
+    "source": "https://commons.wikimedia.org/wiki/File:Logo_of_the_Carrier_Corporation.svg",
+    "author": "Carrier Corporation",
+    "license": "Public domain"
+   }
+  },
+  "hitachi": {
+   "image": "/img/brands/hitachi.png",
+   "credit": {
+    "file": "File:Hitachi 2025 logo.svg",
+    "source": "https://commons.wikimedia.org/wiki/File:Hitachi_2025_logo.svg",
+    "author": "Hitachi, Ltd.",
+    "license": "Public domain"
+   }
+  },
+  "bosch": {
+   "image": "/img/brands/bosch.png",
+   "credit": {
+    "file": "File:Bosch-logo.svg",
+    "source": "https://commons.wikimedia.org/wiki/File:Bosch-logo.svg",
+    "author": "Robert BOSCH GmbH",
+    "license": "Public domain"
+   }
+  },
+  "dyson": {
+   "image": "/img/brands/dyson.png",
+   "credit": {
+    "file": "File:Dyson logo.svg",
+    "source": "https://commons.wikimedia.org/wiki/File:Dyson_logo.svg",
+    "author": "Dyson, Vectorized by Kyle the hacker",
+    "license": "Public domain"
+   }
+  },
+  "havells": {
+   "image": "/img/brands/havells.png",
+   "credit": {
+    "file": "File:Havells Logo.svg",
+    "source": "https://commons.wikimedia.org/wiki/File:Havells_Logo.svg",
+    "author": "Havells India Limited",
+    "license": "Public domain"
+   }
+  },
+  "ecovacs": {
+   "image": "/img/brands/ecovacs.png",
+   "credit": {
+    "file": "File:ECOVACS ROBOTICS.png",
+    "source": "https://commons.wikimedia.org/wiki/File:ECOVACS_ROBOTICS.png",
+    "author": "ECOVACS ROBOTICS's Graphic Design Team",
+    "license": "Public domain"
+   }
+  },
+  "roborock": {
+   "image": "/img/brands/roborock.png",
+   "credit": {
+    "file": "File:Roborock logo.svg",
+    "source": "https://commons.wikimedia.org/wiki/File:Roborock_logo.svg",
+    "author": "Beijing Roborock Technology Co. Ltd.",
+    "license": "Public domain"
+   }
+  },
+  "bajaj": {
+   "image": "/img/brands/bajaj.png",
+   "credit": {
+    "source": "https://www.bajajelectricals.com/",
+    "author": "Bajaj Electricals",
+    "license": "Trademark of Bajaj Electricals (site icon, used descriptively)"
+   }
+  },
+  "crompton": {
+   "image": "/img/brands/crompton.png",
+   "credit": {
+    "source": "https://www.crompton.co.in/",
+    "author": "Crompton",
+    "license": "Trademark of Crompton (site icon, used descriptively)"
+   }
+  },
+  "orient": {
+   "image": "/img/brands/orient.png",
+   "credit": {
+    "source": "https://www.orientelectric.com/",
+    "author": "Orient Electric",
+    "license": "Trademark of Orient Electric (site icon, used descriptively)"
+   }
+  },
+  "usha": {
+   "image": "/img/brands/usha.png",
+   "credit": {
+    "source": "https://www.usha.com/",
+    "author": "Usha",
+    "license": "Trademark of Usha (site icon, used descriptively)"
+   }
+  },
+  "atomberg": {
+   "image": "/img/brands/atomberg.png",
+   "credit": {
+    "source": "https://atomberg.com/",
+    "author": "Atomberg",
+    "license": "Trademark of Atomberg (site icon, used descriptively)"
+   }
+  },
+  "aosmith": {
+   "image": "/img/brands/aosmith.png",
+   "credit": {
+    "file": "File:AO Smith logo.svg",
+    "source": "https://commons.wikimedia.org/wiki/File:AO_Smith_logo.svg",
+    "author": "A. O. Smith",
+    "license": "Public domain"
+   }
+  },
+  "prestige": {
+   "image": "/img/brands/prestige.png",
+   "credit": {
+    "source": "https://shop.ttkprestige.com/",
+    "author": "Prestige",
+    "license": "Trademark of Prestige (site icon, used descriptively)"
+   }
+  },
+  "pigeon": {
+   "image": "/img/brands/pigeon.png",
+   "credit": {
+    "source": "https://www.stovekraft.com/",
+    "author": "Pigeon",
+    "license": "Trademark of Pigeon (site icon, used descriptively)"
+   }
+  },
+  "butterfly": {
+   "image": "/img/brands/butterfly.png",
+   "credit": {
+    "source": "https://www.butterflyindia.com/",
+    "author": "Butterfly",
+    "license": "Trademark of Butterfly (site icon, used descriptively)"
+   }
+  },
+  "preethi": {
+   "image": "/img/brands/preethi.png",
+   "credit": {
+    "source": "https://www.preethi.in/",
+    "author": "Preethi",
+    "license": "Trademark of Preethi (site icon, used descriptively)"
+   }
+  },
+  "morphyrichards": {
+   "image": "/img/brands/morphyrichards.png",
+   "credit": {
+    "source": "https://www.morphyrichardsindia.com/",
+    "author": "Morphy Richards",
+    "license": "Trademark of Morphy Richards (site icon, used descriptively)"
+   }
+  },
+  "agaro": {
+   "image": "/img/brands/agaro.png",
+   "credit": {
+    "source": "https://agarolifestyle.com/",
+    "author": "AGARO",
+    "license": "Trademark of AGARO (site icon, used descriptively)"
+   }
+  },
+  "faber": {
+   "image": "/img/brands/faber.png",
+   "credit": {
+    "source": "https://www.faberindia.com/",
+    "author": "Faber",
+    "license": "Trademark of Faber (site icon, used descriptively)"
+   }
+  },
+  "glen": {
+   "image": "/img/brands/glen.png",
+   "credit": {
+    "source": "https://www.glenindia.com/",
+    "author": "Glen",
+    "license": "Trademark of Glen (site icon, used descriptively)"
+   }
+  },
+  "braun": {
+   "image": "/img/brands/braun.png",
+   "credit": {
+    "file": "File:Braun logo 1990er.svg",
+    "source": "https://commons.wikimedia.org/wiki/File:Braun_logo_1990er.svg",
+    "author": "Braun",
+    "license": "Public domain"
+   }
+  },
+  "lloyd": {
+   "image": "/img/brands/lloyd.png",
+   "credit": {
+    "source": "https://www.mylloyd.com/",
+    "author": "Lloyd",
+    "license": "Trademark of Lloyd (site icon, used descriptively)"
+   }
+  },
+  "thomson": {
+   "image": "/img/brands/thomson.png",
+   "credit": {
+    "file": "File:Vantiva-logo.png",
+    "source": "https://commons.wikimedia.org/wiki/File:Vantiva-logo.png",
+    "author": "Vantiva",
+    "license": "CC BY-SA 4.0"
+   }
+  }
+ },
+ "categories": {
+  "smartphones": {
+   "image": "/img/categories/smartphones.jpg",
+   "credit": {
+    "file": "File:Wikipedia homepage on a large Android phone, 2015-04-16.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Wikipedia_homepage_on_a_large_Android_phone,_2015-04-16.jpg",
+    "author": "Sage Ross",
+    "license": "CC BY-SA 4.0"
+   }
+  },
+  "tablets": {
+   "image": "/img/categories/tablets.jpg",
+   "credit": {
+    "file": "File:12.9 iPad Pro 1st Gen And Galaxy Tab S8 Ultra Size Comparison.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:12.9_iPad_Pro_1st_Gen_And_Galaxy_Tab_S8_Ultra_Size_Comparison.jpg",
+    "author": "Dylan240",
+    "license": "CC0"
+   }
+  },
+  "laptops": {
+   "image": "/img/categories/laptops.jpg",
+   "credit": {
+    "file": "File:Laptop collage.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Laptop_collage.jpg",
+    "author": "Top left: PremeditatedTop right: Tom PageBottom left and right: Maurizio Pesce",
+    "license": "CC BY 2.0"
+   }
+  },
+  "desktops": {
+   "image": "/img/categories/desktops.png",
+   "credit": {
+    "file": "File:Desktop computer system diagram (English).svg",
+    "source": "https://commons.wikimedia.org/wiki/File:Desktop_computer_system_diagram_(English).svg",
+    "author": "Photograph: kjarrett on Flickr",
+    "license": "CC BY 2.0"
+   }
+  },
+  "monitors": {
+   "image": "/img/categories/monitors.png",
+   "credit": {
+    "file": "File:MonitorLCDlcd.svg",
+    "source": "https://commons.wikimedia.org/wiki/File:MonitorLCDlcd.svg",
+    "author": "Михајло Анђелковић (original picture), modification: Mielon",
+    "license": "CC BY-SA 3.0"
+   }
+  },
+  "printers": {
+   "image": "/img/categories/printers.jpg",
+   "credit": {
+    "file": "File:HP Laserjet 5 DN 1.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:HP_Laserjet_5_DN_1.jpg",
+    "author": "Thiemo Schuff",
+    "license": "CC BY-SA 3.0 de"
+   }
+  },
+  "smartwatches": {
+   "image": "/img/categories/smartwatches.jpg",
+   "credit": {
+    "file": "File:Samsung Galaxy Watch.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Samsung_Galaxy_Watch.jpg",
+    "author": "User natchayapong from Pixabay.com",
+    "license": "CC0"
+   }
+  },
+  "fitness-bands": {
+   "image": "/img/categories/fitness-bands.jpg",
+   "credit": {
+    "file": "File:Charge 3 (cropped).jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Charge_3_(cropped).jpg",
+    "author": "Vemerce",
+    "license": "CC BY-SA 4.0"
+   }
+  },
+  "earbuds": {
+   "image": "/img/categories/earbuds.jpg",
+   "credit": {
+    "file": "File:Słuchawki referencyjne K-701 firmy AKG.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:S%C5%82uchawki_referencyjne_K-701_firmy_AKG.jpg",
+    "author": "http://muzyczny.pl",
+    "license": "CC BY-SA 4.0"
+   }
+  },
+  "headphones": {
+   "image": "/img/categories/headphones.jpg",
+   "credit": {
+    "file": "File:Słuchawki referencyjne K-701 firmy AKG.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:S%C5%82uchawki_referencyjne_K-701_firmy_AKG.jpg",
+    "author": "http://muzyczny.pl",
+    "license": "CC BY-SA 4.0"
+   }
+  },
+  "speakers": {
+   "image": "/img/categories/speakers.jpg",
+   "credit": {
+    "file": "File:JBL Flip 3 bluetooth speaker (DSCF2653).jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:JBL_Flip_3_bluetooth_speaker_(DSCF2653).jpg",
+    "author": "Trougnouf",
+    "license": "CC BY 4.0"
+   }
+  },
+  "soundbars": {
+   "image": "/img/categories/soundbars.jpg",
+   "credit": {
+    "file": "File:LG LAS260B Soundbar.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:LG_LAS260B_Soundbar.jpg",
+    "author": "Santeri Viinamäki",
+    "license": "CC BY-SA 4.0"
+   }
+  },
+  "tvs": {
+   "image": "/img/categories/tvs.jpg",
+   "credit": {
+    "file": "File:Museum für Kommunikation - Depot Heusenstamm - Technik 12 - Flickr - KlausNahr.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Museum_f%C3%BCr_Kommunikation_-_Depot_Heusenstamm_-_Technik_12_-_Flickr_-_KlausNahr.jpg",
+    "author": "Klaus Nahr from Germany",
+    "license": "CC BY-SA 2.0"
+   }
+  },
+  "cameras": {
+   "image": "/img/categories/cameras.jpg",
+   "credit": {
+    "file": "File:Canon EOS-5D vs EOS-M.JPG",
+    "source": "https://commons.wikimedia.org/wiki/File:Canon_EOS-5D_vs_EOS-M.JPG",
+    "author": "35mm",
+    "license": "CC BY-SA 3.0"
+   }
+  },
+  "action-cameras": {
+   "image": "/img/categories/action-cameras.jpg",
+   "credit": {
+    "file": "File:Mark Schulze Helmet Cam.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Mark_Schulze_Helmet_Cam.jpg",
+    "author": "Pattymooney",
+    "license": "CC BY-SA 3.0"
+   }
+  },
+  "gaming-consoles": {
+   "image": "/img/categories/gaming-consoles.jpg",
+   "credit": {
+    "file": "File:Magnavox-Odyssey-Console-Set.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Magnavox-Odyssey-Console-Set.jpg",
+    "author": "Evan-Amos",
+    "license": "Public domain"
+   }
+  },
+  "routers": {
+   "image": "/img/categories/routers.jpg",
+   "credit": {
+    "file": "File:D-Link DI-524.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:D-Link_DI-524.jpg",
+    "author": "Weihao Chiu @ Chinese Wikipedia",
+    "license": "CC BY-SA 3.0"
+   }
+  },
+  "power-banks": {
+   "image": "/img/categories/power-banks.jpg",
+   "credit": {
+    "file": "File:Acp tzero dsc00309.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Acp_tzero_dsc00309.jpg",
+    "author": "User D0li0 on en.wikipedia",
+    "license": "CC BY-SA 3.0"
+   }
+  },
+  "air-conditioners": {
+   "image": "/img/categories/air-conditioners.jpg",
+   "credit": {
+    "file": "File:MITSUBISHI ELECTRIC WINDOW TYPE AIR CONDITIONER OUTDOOR UNIT.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:MITSUBISHI_ELECTRIC_WINDOW_TYPE_AIR_CONDITIONER_OUTDOOR_UNIT.jpg",
+    "author": "Dinkun Chen",
+    "license": "CC BY-SA 4.0"
+   }
+  },
+  "refrigerators": {
+   "image": "/img/categories/refrigerators.jpg",
+   "credit": {
+    "file": "File:Open refrigerator with food at night.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Open_refrigerator_with_food_at_night.jpg",
+    "author": "W.carter",
+    "license": "CC BY-SA 4.0"
+   }
+  },
+  "washing-machines": {
+   "image": "/img/categories/washing-machines.jpg",
+   "credit": {
+    "file": "File:LG 드럼세탁기와 식기세척기, 영국서 물사용 효율 최우수 제품 수상.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:LG_%EB%93%9C%EB%9F%BC%EC%84%B8%ED%83%81%EA%B8%B0%EC%99%80_%EC%8B%9D%EA%B8%B0%EC%84%B8%EC%B2%99%EA%B8%B0,_%EC%98%81%EA%B5%AD%EC%84%9C_%EB%AC%BC%EC%82%AC%EC%9A%A9_%ED%9A%A8%EC%9C%A8_%EC%B5%9C%EC%9A%B0%EC%88%98_%EC%A0%9C%ED%92%88_%EC%88%98%EC%83%81.jpg",
+    "author": "LG전자",
+    "license": "CC BY 2.0"
+   }
+  },
+  "microwave-ovens": {
+   "image": "/img/categories/microwave-ovens.jpg",
+   "credit": {
+    "file": "File:Panasonic NN-SD69LS 20220410.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Panasonic_NN-SD69LS_20220410.jpg",
+    "author": "Mrbeastmodeallday",
+    "license": "CC BY-SA 4.0"
+   }
+  },
+  "vacuum-cleaners": {
+   "image": "/img/categories/vacuum-cleaners.jpg",
+   "credit": {
+    "file": "File:Numatic Henry vacuum cleaner (3308986870) (cropped).jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Numatic_Henry_vacuum_cleaner_(3308986870)_(cropped).jpg",
+    "author": "Tnarik Innael from London",
+    "license": "CC BY-SA 2.0"
+   }
+  },
+  "air-coolers": {
+   "image": "/img/categories/air-coolers.jpg",
+   "credit": {
+    "file": "File:Tools 4 Water 002.JPG",
+    "source": "https://commons.wikimedia.org/wiki/File:Tools_4_Water_002.JPG",
+    "author": "لا روسا",
+    "license": "CC BY-SA 4.0"
+   }
+  },
+  "ceiling-fans": {
+   "image": "/img/categories/ceiling-fans.png",
+   "credit": {
+    "file": "File:Ventilatore a soffitto (3).png",
+    "source": "https://commons.wikimedia.org/wiki/File:Ventilatore_a_soffitto_(3).png",
+    "author": "Antonio Mette",
+    "license": "CC BY-SA 4.0"
+   }
+  },
+  "water-heaters": {
+   "image": "/img/categories/water-heaters.jpg",
+   "credit": {
+    "file": "File:Natural gas storage water heater.gif",
+    "source": "https://commons.wikimedia.org/wiki/File:Natural_gas_storage_water_heater.gif",
+    "author": "US Department of Energy",
+    "license": "Public domain"
+   }
+  },
+  "room-heaters": {
+   "image": "/img/categories/room-heaters.jpg",
+   "credit": {
+    "file": "File:Carbon heater.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Carbon_heater.jpg",
+    "author": "aquila2664",
+    "license": "CC BY 2.5"
+   }
+  },
+  "irons": {
+   "image": "/img/categories/irons.jpg",
+   "credit": {
+    "file": "File:Teal and white electric steam iron - side view.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Teal_and_white_electric_steam_iron_-_side_view.jpg",
+    "author": "Sokolikmawwer0",
+    "license": "CC BY-SA 3.0"
+   }
+  },
+  "dishwashers": {
+   "image": "/img/categories/dishwashers.jpg",
+   "credit": {
+    "file": "File:Dishwasher with dishes.JPG",
+    "source": "https://commons.wikimedia.org/wiki/File:Dishwasher_with_dishes.JPG",
+    "author": "No machine-readable author provided. Piotrus assumed (based on copyright claims).",
+    "license": "CC BY-SA 3.0"
+   }
+  },
+  "air-fryers": {
+   "image": "/img/categories/air-fryers.jpg",
+   "credit": {
+    "file": "File:Tabletop convection oven.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Tabletop_convection_oven.jpg",
+    "author": "Bagoto",
+    "license": "CC BY-SA 4.0"
+   }
+  },
+  "electric-kettles": {
+   "image": "/img/categories/electric-kettles.jpg",
+   "credit": {
+    "file": "File:Bernadotte Wasserkessel.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Bernadotte_Wasserkessel.jpg",
+    "author": "Holger Ellgaard",
+    "license": "CC BY-SA 3.0"
+   }
+  },
+  "induction-cooktops": {
+   "image": "/img/categories/induction-cooktops.jpg",
+   "credit": {
+    "file": "File:Kookplaat inductie.JPG",
+    "source": "https://commons.wikimedia.org/wiki/File:Kookplaat_inductie.JPG",
+    "author": "Erik1980 at Dutch Wikipedia",
+    "license": "CC BY-SA 3.0"
+   }
+  },
+  "kitchen-chimneys": {
+   "image": "/img/categories/kitchen-chimneys.jpg",
+   "credit": {
+    "file": "File:Extractor-hood.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Extractor-hood.jpg",
+    "author": "http://en.wikipedia.org/wiki/User:Iain",
+    "license": "Copyrighted free use"
+   }
+  },
+  "otg-ovens": {
+   "image": "/img/categories/otg-ovens.jpg",
+   "credit": {
+    "file": "File:Consumer Reports - Hamilton Beach Digital toaster.tiff",
+    "source": "https://commons.wikimedia.org/wiki/File:Consumer_Reports_-_Hamilton_Beach_Digital_toaster.tiff",
+    "author": "Consumer Reports",
+    "license": "CC BY-SA 4.0"
+   }
+  },
+  "hair-dryers": {
+   "image": "/img/categories/hair-dryers.jpg",
+   "credit": {
+    "file": "File:Hairdryer 20101109.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Hairdryer_20101109.jpg",
+    "author": "Batholith (talk)",
+    "license": "Public domain"
+   }
+  },
+  "hair-straighteners": {
+   "image": "/img/categories/hair-straighteners.jpg",
+   "credit": {
+    "file": "File:Brennschere, Brennzange.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Brennschere,_Brennzange.jpg",
+    "author": "Peng 11:41, 27 October 2007 (UTC) kopiert von Krünitz Oeconomische Encyclopädie",
+    "license": "Public domain"
+   }
+  },
+  "trimmers": {
+   "image": "/img/categories/trimmers.jpg",
+   "credit": {
+    "file": "File:Philips Norelco 9700 Rotary Electric Shaver (30973817280).jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Philips_Norelco_9700_Rotary_Electric_Shaver_(30973817280).jpg",
+    "author": "moo.review",
+    "license": "CC BY 2.0"
+   }
+  }
+ },
+ "products": {
+  "samsung-neo-qled-8k-qn900d-75": null,
+  "samsung-neo-qled-4k-qn85d-65": null,
+  "samsung-crystal-4k-vision-pro-55": null,
+  "samsung-the-frame-55-2024": null,
+  "samsung-crystal-4k-vision-pro-43": null,
+  "samsung-hw-q990d-soundbar": null,
+  "samsung-hw-b550-soundbar": null,
+  "samsung-15-ton-3-star-inverter-split-ac-ar18cylzabe": null,
+  "samsung-15-ton-5-star-windfree-ai-inverter-ac": null,
+  "samsung-bespoke-ai-653l-side-by-side": null,
+  "samsung-236l-double-door-convertible-5-in-1": null,
+  "samsung-324l-triple-door-frost-free": null,
+  "samsung-9-kg-ecobubble-front-load-ww90t4040ce": null,
+  "samsung-8-kg-top-load-inverter-wa80bg4441by": null,
+  "samsung-32-l-convection-mc32db7746kp": null,
+  "samsung-samsung-13-place-dw60m5070fs": null,
+  "xiaomi-redmi-xiaomi-x-pro-qled-55": null,
+  "xiaomi-redmi-redmi-smart-fire-tv-43": null,
+  "xiaomi-redmi-xiaomi-tv-a-pro-32": null,
+  "xiaomi-redmi-mi-power-bank-3i-20000mah": null,
+  "xiaomi-redmi-mi-router-4a-gigabit": null,
+  "xiaomi-redmi-xiaomi-beard-trimmer-2c": null,
+  "oneplus-oneplus-tv-q2-pro-55": null,
+  "realme-realme-smart-tv-x-43": null,
+  "motorola-motorola-envisionx-qled-55": null,
+  "hp-hp-smart-tank-580-aio": null,
+  "hp-hp-laserjet-pro-m126nw": null,
+  "hp-hp-deskjet-2331": null,
+  "asus-asus-rt-ax55-ax1800": null,
+  "asus-asus-rog-rapture-gt-ax6000": null,
+  "sony-bravia-8-oled-65-k-65xr80": null,
+  "sony-bravia-7-mini-led-65": null,
+  "sony-bravia-3-55-k-55s30": null,
+  "sony-bravia-2-43-k-43s25": null,
+  "sony-ht-a7000-712-soundbar": null,
+  "sony-ht-s400-21-soundbar": null,
+  "lg-lg-oled-evo-c4-65": null,
+  "lg-lg-oled-evo-g4-65": null,
+  "lg-lg-qned82-55": null,
+  "lg-lg-ut80-50": null,
+  "lg-lg-lq64-32": null,
+  "lg-lg-s90ty-513-soundbar": null,
+  "lg-lg-s40t-21-soundbar": null,
+  "lg-lg-15-ton-5-star-dual-inverter-ai": null,
+  "lg-lg-15-ton-3-star-dual-inverter": null,
+  "lg-lg-655l-side-by-side-gl-b257epzx": null,
+  "lg-lg-260l-double-door-gl-s292rdsy": null,
+  "lg-lg-185l-single-door-gl-d201abeu": null,
+  "lg-lg-9-kg-front-load-fhp1209z5p": null,
+  "lg-lg-8-kg-top-load-t80sksf1z": null,
+  "lg-lg-28-l-convection-mc2846bv": null,
+  "lg-lg-puricare-as60ghwg0": null,
+  "lg-lg-14-place-quadwash-dfb424fp": null,
+  "panasonic-panasonic-w95-4k-mini-led-65": null,
+  "panasonic-panasonic-lx800-55": null,
+  "panasonic-panasonic-15-ton-5-star-wi-fi-inverter": null,
+  "panasonic-panasonic-15-ton-3-star-inverter": null,
+  "panasonic-panasonic-592l-side-by-side-nr-bs62": null,
+  "panasonic-panasonic-307l-frost-free-double-door": null,
+  "panasonic-panasonic-8-kg-front-load-na-148mb1w01": null,
+  "panasonic-panasonic-27l-convection-nn-ct353b": null,
+  "panasonic-panasonic-er-gb44-beard-trimmer": null,
+  "panasonic-panasonic-mx-ac400-super-mixer-grinder": null,
+  "panasonic-panasonic-nb-h3203-32l-otg": null,
+  "philips-philips-4k-ambilight-55put8508": null,
+  "philips-philips-43put7908": null,
+  "philips-philips-tab8507b-soundbar": null,
+  "philips-philips-ac121520": null,
+  "philips-philips-ac3858-series-3000": null,
+  "philips-philips-bhs397-straightener": null,
+  "philips-philips-hp8302-straightener": null,
+  "philips-philips-bt3211-beard-trimmer": null,
+  "philips-philips-oneblade-qp2525": null,
+  "philips-philips-mg3760-multigroom": null,
+  "philips-philips-hd9252-essential-airfryer": null,
+  "philips-philips-hd9200-airfryer": null,
+  "philips-philips-gc1905-steam-iron": null,
+  "philips-philips-hd1172-dry-iron": null,
+  "philips-philips-hl7756-mixer-grinder": null,
+  "philips-philips-hd9306-kettle": null,
+  "tcl-tcl-c655-pro-qled-55": null,
+  "tcl-tcl-c855-mini-led-65": null,
+  "tcl-tcl-p755-55-4k": null,
+  "tcl-tcl-s5400-32-smart": null,
+  "tcl-tcl-s643w-31-soundbar": null,
+  "tcl-tcl-15-ton-3-star-inverter": null,
+  "hisense-hisense-u8n-mini-led-65": null,
+  "hisense-hisense-e7n-55": null,
+  "hisense-hisense-a6n-43": null,
+  "hisense-hisense-15-ton-3-star-inverter": null,
+  "hisense-hisense-564l-side-by-side": null,
+  "bose-smart-ultra-soundbar": null,
+  "bose-smart-soundbar-600": null,
+  "jbl-jbl-bar-500-51": null,
+  "jbl-jbl-cinema-sb180": null,
+  "boat-boat-aavante-bar-1700": null,
+  "sennheiser-ambeo-soundbar-plus": null,
+  "canon-pixma-g3010-ink-tank": null,
+  "canon-pixma-g2010": null,
+  "canon-imageclass-mf264dw-ii": null,
+  "canon-pixma-ts207": null,
+  "epson-epson-ecotank-l3250": null,
+  "epson-epson-ecotank-l3210": null,
+  "epson-epson-ecotank-l5290": null,
+  "epson-epson-ecotank-l8050-photo": null,
+  "epson-epson-workforce-wf-100": null,
+  "brother-brother-hl-l2321d-laser": null,
+  "brother-brother-dcp-t426w-ink-tank": null,
+  "brother-brother-dcp-l2541dw": null,
+  "brother-brother-hl-t4000dw": null,
+  "tp-link-tp-link-archer-ax23-ax1800": null,
+  "tp-link-tp-link-archer-ax55": null,
+  "tp-link-tp-link-archer-c6-ac1200": null,
+  "tp-link-tp-link-deco-x20-2-pack": null,
+  "tp-link-tp-link-archer-be550": null,
+  "tp-link-tp-link-tl-wr841n": null,
+  "d-link-d-link-dir-x1560-ax1500": null,
+  "d-link-d-link-dir-615": null,
+  "d-link-d-link-covr-x1862-mesh": null,
+  "ambrane-ambrane-stylo-20000mah-20w": null,
+  "ambrane-ambrane-stylo-q-10000mah": null,
+  "ambrane-ambrane-raylo-20k-225w": null,
+  "whirlpool-whirlpool-192-l-2-star-direct-cool": null,
+  "whirlpool-whirlpool-265-l-3-star-frost-free": null,
+  "whirlpool-whirlpool-453-l-french-door": null,
+  "whirlpool-whirlpool-340-l-frost-free-triple-door": null,
+  "whirlpool-whirlpool-75-kg-5-star-fully-automatic-top-load": null,
+  "whirlpool-whirlpool-8-kg-front-load-fresh-care": null,
+  "whirlpool-whirlpool-65-kg-semi-automatic": null,
+  "whirlpool-whirlpool-30-l-convection-magicook": null,
+  "whirlpool-whirlpool-15-ton-3-star-magicool-inverter": null,
+  "voltas-voltas-15-ton-5-star-inverter-split-185v-czt": null,
+  "voltas-voltas-15-ton-3-star-inverter-split-173v-vectra": null,
+  "voltas-voltas-1-ton-3-star-split": null,
+  "voltas-voltas-15-ton-3-star-window-ac": null,
+  "voltas-voltas-2-ton-3-star-inverter-split": null,
+  "voltas-voltas-beko-340-l-frost-free": null,
+  "voltas-voltas-beko-185-l-direct-cool": null,
+  "voltas-voltas-beko-7-kg-front-load": null,
+  "voltas-voltas-beko-df8-8-place": null,
+  "voltas-voltas-desert-cooler-70l": null,
+  "daikin-daikin-15-ton-5-star-inverter-ftkl50": null,
+  "daikin-daikin-15-ton-3-star-inverter-ftkm50": null,
+  "daikin-daikin-1-ton-3-star-inverter": null,
+  "daikin-daikin-2-ton-3-star-inverter": null,
+  "daikin-daikin-15-ton-4-star-inverter-ftkj50": null,
+  "daikin-daikin-mc30yvm7-air-purifier": null,
+  "blue-star-blue-star-15-ton-5-star-inverter-ic518dnur": null,
+  "blue-star-blue-star-15-ton-3-star-inverter-ia318vku": null,
+  "blue-star-blue-star-1-ton-3-star-inverter": null,
+  "blue-star-blue-star-15-ton-3-star-window": null,
+  "blue-star-blue-star-05-ton-water-dispenser": null,
+  "haier-haier-258-l-3-star-double-door": null,
+  "haier-haier-598-l-side-by-side": null,
+  "haier-haier-190-l-5-star-single-door": null,
+  "haier-haier-8-kg-front-load-hw80-b14959s8u1": null,
+  "haier-haier-75-kg-top-load": null,
+  "haier-haier-15-ton-3-star-inverter-kinouchi": null,
+  "haier-haier-s800qt-55-qled": null,
+  "godrej-godrej-223-l-2-star-double-door": null,
+  "godrej-godrej-564-l-side-by-side": null,
+  "godrej-godrej-180-l-direct-cool": null,
+  "godrej-godrej-8-kg-front-load-eon": null,
+  "godrej-godrej-65-kg-semi-automatic": null,
+  "godrej-godrej-15-ton-5-star-inverter": null,
+  "godrej-godrej-15-ton-3-star-inverter": null,
+  "godrej-godrej-23-l-solo": null,
+  "carrier-carrier-15-ton-5-star-ester-edge-inverter": null,
+  "carrier-carrier-15-ton-3-star-flexicool-inverter": null,
+  "carrier-carrier-1-ton-3-star-inverter": null,
+  "hitachi-hitachi-15-ton-5-star-inverter-kashikoi": null,
+  "hitachi-hitachi-15-ton-3-star-inverter-shizen": null,
+  "hitachi-hitachi-565-l-french-door": null,
+  "hitachi-hitachi-600-l-side-by-side": null,
+  "ifb-ifb-8-kg-front-load-senator-aqua-sx": null,
+  "ifb-ifb-65-kg-front-load-diva-aqua": null,
+  "ifb-ifb-7-kg-top-load-aqua": null,
+  "ifb-ifb-30-l-convection-30sc4": null,
+  "ifb-ifb-20-l-solo-20pm-mec2": null,
+  "ifb-ifb-25-l-convection-25bc4": null,
+  "ifb-ifb-15-ton-3-star-inverter": null,
+  "ifb-ifb-neptune-vx-plus-12-place": null,
+  "bosch-bosch-8-kg-series-6-front-load-wga244a0in": null,
+  "bosch-bosch-7-kg-series-4-front-load": null,
+  "bosch-bosch-series-6-side-by-side": null,
+  "bosch-bosch-series-4-built-in-microwave": null,
+  "bosch-bosch-series-6-13-place-sms6hvi00i": null,
+  "bosch-bosch-series-4-12-place-sms66gi01i": null,
+  "bosch-bosch-truemixx-pro-1000w": null,
+  "dyson-dyson-purifier-cool-tp07": null,
+  "dyson-dyson-purifier-hotcool-hp07": null,
+  "dyson-dyson-airwrap-multi-styler-complete-long": null,
+  "dyson-dyson-corrale-straightener": null,
+  "eureka-forbes-eureka-forbes-aquaguard-aura-rouv": null,
+  "eureka-forbes-aquaguard-delight-nxt-rouv": null,
+  "eureka-forbes-aquasure-from-aquaguard-amrit": null,
+  "eureka-forbes-eureka-forbes-aeroguard-pro": null,
+  "kent-kent-grand-plus-ro": null,
+  "kent-kent-supreme-extra": null,
+  "kent-kent-pearl-ro": null,
+  "kent-kent-aura-room-air-purifier": null,
+  "kent-kent-elegant-electric-kettle-18l": null,
+  "kent-kent-classic-air-fryer-4l": null,
+  "havells-havells-fab-alkaline-water-purifier": null,
+  "havells-havells-digitouch-rouv": null,
+  "havells-havells-15-ton-3-star-inverter-hot-cold": null,
+  "havells-havells-ap-p600": null,
+  "havells-havells-stealth-air-bldc-1200mm": null,
+  "havells-havells-efficiencia-neo-bldc": null,
+  "havells-havells-pacer-1200mm": null,
+  "havells-havells-monza-ec-15l-storage": null,
+  "havells-havells-instanio-prime-3l-instant": null,
+  "havells-havells-plaza-dry-iron": null,
+  "havells-havells-hexo-mixer-grinder-750w": null,
+  "havells-havells-ofr-9-fin-oil-filled-radiator": null,
+  "bajaj-electricals-bajaj-dmh-90-neo-desert-cooler": null,
+  "bajaj-electricals-bajaj-px97-torque-personal-cooler": null,
+  "bajaj-electricals-bajaj-frio-personal-cooler-23l": null,
+  "bajaj-electricals-bajaj-frore-1200mm": null,
+  "bajaj-electricals-bajaj-energos-26-bldc": null,
+  "bajaj-electricals-bajaj-new-shakti-neo-15l": null,
+  "bajaj-electricals-bajaj-flora-3l-instant": null,
+  "bajaj-electricals-bajaj-majesty-rx11-heat-convector": null,
+  "bajaj-electricals-bajaj-dx-6-dry-iron": null,
+  "bajaj-electricals-bajaj-mx-35n-steam-iron": null,
+  "bajaj-electricals-bajaj-rex-500w-mixer-grinder": null,
+  "bajaj-electricals-bajaj-gx-1-mixer-grinder": null,
+  "bajaj-electricals-bajaj-1603-t-16l-otg": null,
+  "bajaj-electricals-bajaj-2800-tmss-28l-otg": null,
+  "bajaj-electricals-bajaj-ktx-17l-kettle": null,
+  "crompton-crompton-energion-hs-1200mm-bldc": null,
+  "crompton-crompton-silentpro-blossom-bldc": null,
+  "crompton-crompton-hill-briz-deco-1200mm": null,
+  "crompton-crompton-arno-neo-15l": null,
+  "crompton-crompton-instabliss-3l-instant": null,
+  "crompton-crompton-optimus-65l-desert-cooler": null,
+  "crompton-crompton-ginie-neo-10l-personal-cooler": null,
+  "crompton-crompton-ameo-750w-mixer-grinder": null,
+  "orient-electric-orient-aeroquiet-bldc-1200mm": null,
+  "orient-electric-orient-apex-fx-1200mm": null,
+  "orient-electric-orient-electric-i-tome-bldc": null,
+  "orient-electric-orient-durachill-90l-desert-cooler": null,
+  "orient-electric-orient-smartcool-dx-30l-personal-cooler": null,
+  "orient-electric-orient-enamour-classic-15l": null,
+  "orient-electric-orient-fabrijoy-dry-iron": null,
+  "usha-usha-bloom-lily-1200mm": null,
+  "usha-usha-hunter-iris-bldc": null,
+  "usha-usha-colt-500w-mixer-grinder": null,
+  "usha-usha-3002-room-heater": null,
+  "usha-usha-ei-1602-dry-iron": null,
+  "atomberg-atomberg-renesa-1200mm-bldc": null,
+  "atomberg-atomberg-efficio-alpha-1200mm": null,
+  "atomberg-atomberg-studio-1200mm-bldc": null,
+  "atomberg-atomberg-zenova-750w-mixer-grinder": null,
+  "symphony-symphony-sumo-75-xl-desert-cooler": null,
+  "symphony-symphony-diet-3d-55i-tower-cooler": null,
+  "symphony-symphony-ice-cube-27-tower-cooler": null,
+  "symphony-symphony-hiflo-40-window-cooler": null,
+  "symphony-symphony-touch-20-personal-cooler": null,
+  "kenstar-kenstar-doublecool-60l-desert-cooler": null,
+  "kenstar-kenstar-little-12l-personal-cooler": null,
+  "kenstar-kenstar-30l-monarch-otg": null,
+  "v-guard-v-guard-divino-15l": null,
+  "v-guard-v-guard-zio-3l-instant": null,
+  "v-guard-v-guard-insight-g-bldc-1200mm": null,
+  "v-guard-v-guard-vmg-750w-mixer-grinder": null,
+  "a-o-smith-a-o-smith-hse-vas-15l": null,
+  "a-o-smith-a-o-smith-elegance-prime-25l": null,
+  "a-o-smith-a-o-smith-ews-3-3l-instant": null,
+  "racold-racold-omnis-lux-15l": null,
+  "racold-racold-eterno-pro-25l": null,
+  "racold-racold-pronto-neo-3l-instant": null,
+  "prestige-prestige-pic-20-1200w-induction": null,
+  "prestige-prestige-pic-160-1900w-induction": null,
+  "prestige-prestige-atlas-1600w-induction": null,
+  "prestige-prestige-iris-750w-mixer-grinder": null,
+  "prestige-prestige-pkoss-15l-kettle": null,
+  "prestige-prestige-paf-60-air-fryer-42l": null,
+  "prestige-prestige-gkh-600-hood": null,
+  "pigeon-pigeon-favourite-1800w-induction": null,
+  "pigeon-pigeon-acer-plus-1800w-induction": null,
+  "pigeon-pigeon-amaze-plus-15l-kettle": null,
+  "pigeon-pigeon-joy-400w-mixer-grinder": null,
+  "butterfly-butterfly-jet-elite-750w-mixer-grinder": null,
+  "butterfly-butterfly-smart-750w-wet-grinder-mixer": null,
+  "butterfly-butterfly-rhino-plus-2000w-induction": null,
+  "butterfly-butterfly-ekn-15l-kettle": null,
+  "preethi-preethi-zodiac-mg-218-750w": null,
+  "preethi-preethi-blue-leaf-diamond-750w": null,
+  "preethi-preethi-steele-600w": null,
+  "morphy-richards-morphy-richards-52-rcss-52l-otg": null,
+  "morphy-richards-morphy-richards-40-rcss-40l-otg": null,
+  "morphy-richards-morphy-richards-venture-17l-kettle": null,
+  "morphy-richards-morphy-richards-glide-1250w-steam-iron": null,
+  "morphy-richards-morphy-richards-55l-digital-air-fryer": null,
+  "agaro-agaro-regency-45l-air-fryer": null,
+  "agaro-agaro-galaxy-65l-digital-air-fryer": null,
+  "agaro-agaro-esteem-18l-kettle": null,
+  "agaro-agaro-mt-6001-multi-grooming-trimmer": null,
+  "faber-faber-hood-glamour-plus-3d-60cm": null,
+  "faber-faber-hood-primus-plus-energy-90cm": null,
+  "faber-faber-hood-ruby-60cm": null,
+  "elica-elica-wdfl-606-hac-60cm": null,
+  "elica-elica-spot-h6-eds-90cm": null,
+  "hindware-hindware-nevio-60cm-auto-clean": null,
+  "hindware-hindware-clarissa-90cm": null,
+  "hindware-hindware-atlantic-ondeo-15l": null,
+  "hindware-hindware-smart-appliances-snowcrest-90l": null,
+  "glen-glen-6071-60cm-auto-clean": null,
+  "glen-glen-3070-induction-cooktop": null,
+  "vega-vega-x-glam-vhsh-21": null,
+  "vega-vega-3-in-1-hair-styler-vhscc-01": null,
+  "vega-vega-power-series-vhth-26": null,
+  "braun-braun-series-3-proskin-3040s-shaver": null,
+  "braun-braun-bt3221-beard-trimmer": null,
+  "braun-braun-series-9-pro-shaver": null,
+  "lloyd-lloyd-15-ton-5-star-inverter-split-gls18i5fwbew": null,
+  "lloyd-lloyd-15-ton-3-star-inverter-split": null,
+  "lloyd-lloyd-15-ton-3-star-window-ac": null,
+  "lloyd-lloyd-43-inch-4k-smart-tv": null,
+  "lloyd-lloyd-32-inch-hd-smart-tv": null,
+  "lloyd-lloyd-260-l-3-star-frost-free-double-door": null,
+  "lloyd-lloyd-7-kg-fully-automatic-top-load": null,
+  "vu-vu-gloled-55-inch-4k-google-tv": null,
+  "vu-vu-vibe-43-inch-qled-google-tv": null,
+  "vu-vu-masterpiece-glo-qled-85-inch": null,
+  "vu-vu-premium-32-inch-smart-tv": null,
+  "thomson-thomson-43-inch-qled-google-tv": null,
+  "thomson-thomson-32-inch-alpha-hd-smart-tv": null,
+  "thomson-thomson-55-inch-oathpro-max-4k": null,
+  "thomson-thomson-8-kg-semi-automatic-top-load": null,
+  "apple-iphone-16-pro-max": {
+   "image": "/img/products/apple-iphone-16-pro-max.png",
+   "credit": {
+    "file": "File:IPhone 16 Pro Vector.svg",
+    "source": "https://commons.wikimedia.org/wiki/File:IPhone_16_Pro_Vector.svg",
+    "author": "Rafael Fernandez",
+    "license": "CC BY-SA 4.0",
+    "matched": "IPhone 16 Pro"
+   }
+  },
+  "apple-iphone-16-pro": {
+   "image": "/img/products/apple-iphone-16-pro.png",
+   "credit": {
+    "file": "File:IPhone 16 Pro Vector.svg",
+    "source": "https://commons.wikimedia.org/wiki/File:IPhone_16_Pro_Vector.svg",
+    "author": "Rafael Fernandez",
+    "license": "CC BY-SA 4.0",
+    "matched": "IPhone 16 Pro"
+   }
+  },
+  "apple-iphone-16": {
+   "image": "/img/products/apple-iphone-16.png",
+   "credit": {
+    "file": "File:IPhone 16 Vector.svg",
+    "source": "https://commons.wikimedia.org/wiki/File:IPhone_16_Vector.svg",
+    "author": "Rafael Fernandez",
+    "license": "CC BY-SA 4.0",
+    "matched": "IPhone 16"
+   }
+  },
+  "apple-iphone-16-plus": {
+   "image": "/img/products/apple-iphone-16-plus.png",
+   "credit": {
+    "file": "File:IPhone 16 Vector.svg",
+    "source": "https://commons.wikimedia.org/wiki/File:IPhone_16_Vector.svg",
+    "author": "Rafael Fernandez",
+    "license": "CC BY-SA 4.0",
+    "matched": "IPhone 16"
+   }
+  },
+  "apple-iphone-16e": {
+   "image": "/img/products/apple-iphone-16e.png",
+   "credit": {
+    "file": "File:IPhone 16e Vector.svg",
+    "source": "https://commons.wikimedia.org/wiki/File:IPhone_16e_Vector.svg",
+    "author": "Rafael Fernandez",
+    "license": "CC BY-SA 4.0",
+    "matched": "IPhone 16e"
+   }
+  },
+  "apple-iphone-15": {
+   "image": "/img/products/apple-iphone-15.png",
+   "credit": {
+    "file": "File:IPhone 15 Vector.svg",
+    "source": "https://commons.wikimedia.org/wiki/File:IPhone_15_Vector.svg",
+    "author": "Rafael Fernandez",
+    "license": "CC BY-SA 4.0",
+    "matched": "IPhone 15"
+   }
+  },
+  "apple-iphone-14": {
+   "image": "/img/products/apple-iphone-14.png",
+   "credit": {
+    "file": "File:IPhone 14 vector.svg",
+    "source": "https://commons.wikimedia.org/wiki/File:IPhone_14_vector.svg",
+    "author": "Rafael Fernandez",
+    "license": "CC BY-SA 4.0",
+    "matched": "IPhone 14"
+   }
+  },
+  "apple-iphone-13": {
+   "image": "/img/products/apple-iphone-13.png",
+   "credit": {
+    "file": "File:IPhone 13 vector.svg",
+    "source": "https://commons.wikimedia.org/wiki/File:IPhone_13_vector.svg",
+    "author": "Rafael Fernandez",
+    "license": "CC BY-SA 4.0",
+    "matched": "IPhone 13"
+   }
+  },
+  "apple-iphone-se-3rd-gen": null,
+  "apple-ipad-pro-13-m4": {
+   "image": "/img/products/apple-ipad-pro-13-m4.jpg",
+   "credit": {
+    "file": "File:Wikipedia on iPad Pro.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Wikipedia_on_iPad_Pro.jpg",
+    "author": "彭家杰",
+    "license": "CC BY-SA 4.0",
+    "matched": "IPad Pro"
+   }
+  },
+  "apple-ipad-air-11-m2": {
+   "image": "/img/products/apple-ipad-air-11-m2.jpg",
+   "credit": {
+    "file": "File:IPad Air 2020 (51012790753).jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:IPad_Air_2020_(51012790753).jpg",
+    "author": "ajay_suresh",
+    "license": "CC BY 2.0",
+    "matched": "IPad Air"
+   }
+  },
+  "apple-ipad-10th-gen": null,
+  "apple-ipad-mini-a17-pro": {
+   "image": "/img/products/apple-ipad-mini-a17-pro.png",
+   "credit": {
+    "file": "File:IPad Mini.png",
+    "source": "https://commons.wikimedia.org/wiki/File:IPad_Mini.png",
+    "author": "KK IN HK",
+    "license": "CC BY-SA 4.0",
+    "matched": "IPad Mini"
+   }
+  },
+  "apple-macbook-air-13-m3": {
+   "image": "/img/products/apple-macbook-air-13-m3.jpg",
+   "credit": {
+    "file": "File:Macbook Air 15 inch - 2 (blurred).jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Macbook_Air_15_inch_-_2_(blurred).jpg",
+    "author": "User:KKPCW",
+    "license": "CC BY-SA 4.0",
+    "matched": "MacBook Air"
+   }
+  },
+  "apple-macbook-air-15-m3": {
+   "image": "/img/products/apple-macbook-air-15-m3.jpg",
+   "credit": {
+    "file": "File:Macbook Air 15 inch - 2 (blurred).jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Macbook_Air_15_inch_-_2_(blurred).jpg",
+    "author": "User:KKPCW",
+    "license": "CC BY-SA 4.0",
+    "matched": "MacBook Air"
+   }
+  },
+  "apple-macbook-pro-14-m4": {
+   "image": "/img/products/apple-macbook-pro-14-m4.jpg",
+   "credit": {
+    "file": "File:MacBook Pro 16 (M1 Pro, 2021) - Wikipedia.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:MacBook_Pro_16_(M1_Pro,_2021)_-_Wikipedia.jpg",
+    "author": "Premeditated",
+    "license": "CC BY-SA 4.0",
+    "matched": "MacBook Pro"
+   }
+  },
+  "apple-macbook-pro-16-m4-pro": {
+   "image": "/img/products/apple-macbook-pro-16-m4-pro.jpg",
+   "credit": {
+    "file": "File:MacBook Pro 16 (M1 Pro, 2021) - Wikipedia.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:MacBook_Pro_16_(M1_Pro,_2021)_-_Wikipedia.jpg",
+    "author": "Premeditated",
+    "license": "CC BY-SA 4.0",
+    "matched": "MacBook Pro"
+   }
+  },
+  "apple-macbook-air-13-m1": {
+   "image": "/img/products/apple-macbook-air-13-m1.jpg",
+   "credit": {
+    "file": "File:Macbook Air 15 inch - 2 (blurred).jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Macbook_Air_15_inch_-_2_(blurred).jpg",
+    "author": "User:KKPCW",
+    "license": "CC BY-SA 4.0",
+    "matched": "MacBook Air"
+   }
+  },
+  "apple-mac-mini-m4": {
+   "image": "/img/products/apple-mac-mini-m4.png",
+   "credit": {
+    "file": "File:Apple Mac Mini M4.svg",
+    "source": "https://commons.wikimedia.org/wiki/File:Apple_Mac_Mini_M4.svg",
+    "author": "LoMit",
+    "license": "CC0",
+    "matched": "Mac Mini"
+   }
+  },
+  "apple-imac-24-m4": null,
+  "apple-apple-watch-series-10": null,
+  "apple-apple-watch-ultra-2": null,
+  "apple-apple-watch-se-2nd-gen": null,
+  "apple-airpods-pro-2nd-gen-usb-c": {
+   "image": "/img/products/apple-airpods-pro-2nd-gen-usb-c.jpg",
+   "credit": {
+    "file": "File:AirPods Pro 3 with case.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:AirPods_Pro_3_with_case.jpg",
+    "author": "Auggie G",
+    "license": "CC BY 3.0",
+    "matched": "AirPods Pro"
+   }
+  },
+  "apple-airpods-4th-gen": null,
+  "apple-airpods-4th-gen-with-anc": null,
+  "apple-airpods-max-usb-c": {
+   "image": "/img/products/apple-airpods-max-usb-c.jpg",
+   "credit": {
+    "file": "File:Apple airpods max 1.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Apple_airpods_max_1.jpg",
+    "author": "Arne Müseler",
+    "license": "CC BY-SA 3.0 de",
+    "matched": "AirPods Max"
+   }
+  },
+  "samsung-galaxy-s25-ultra": null,
+  "samsung-galaxy-s25": null,
+  "samsung-galaxy-s24-fe": {
+   "image": "/img/products/samsung-galaxy-s24-fe.jpg",
+   "credit": {
+    "file": "File:Samsung Galaxy S24, Sperrbildschirm.JPG",
+    "source": "https://commons.wikimedia.org/wiki/File:Samsung_Galaxy_S24,_Sperrbildschirm.JPG",
+    "author": "C.Stadler/Bwag",
+    "license": "CC BY-SA 4.0",
+    "matched": "Samsung Galaxy S24"
+   }
+  },
+  "samsung-galaxy-z-fold6": null,
+  "samsung-galaxy-z-flip6": null,
+  "samsung-galaxy-a56-5g": {
+   "image": "/img/products/samsung-galaxy-a56-5g.jpg",
+   "credit": {
+    "file": "File:Samsung Galaxy A56 5G 2025.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Samsung_Galaxy_A56_5G_2025.jpg",
+    "author": "Captainmorlypogi1959",
+    "license": "CC BY-SA 4.0",
+    "matched": "Samsung Galaxy A56 5G"
+   }
+  },
+  "samsung-galaxy-a36-5g": {
+   "image": "/img/products/samsung-galaxy-a36-5g.jpg",
+   "credit": {
+    "file": "File:Samsung Galaxy A36 5G 2025.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Samsung_Galaxy_A36_5G_2025.jpg",
+    "author": "Captainmorlypogi1959",
+    "license": "CC BY-SA 4.0",
+    "matched": "Samsung Galaxy A36 5G"
+   }
+  },
+  "samsung-galaxy-a16-5g": {
+   "image": "/img/products/samsung-galaxy-a16-5g.jpg",
+   "credit": {
+    "file": "File:Samsung Galaxy A16 5G 2025.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Samsung_Galaxy_A16_5G_2025.jpg",
+    "author": "Captainmorlypogi1959",
+    "license": "CC BY-SA 4.0",
+    "matched": "Samsung Galaxy A16"
+   }
+  },
+  "samsung-galaxy-m35-5g": {
+   "image": "/img/products/samsung-galaxy-m35-5g.jpg",
+   "credit": {
+    "file": "File:Galaxy M35 front.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Galaxy_M35_front.jpg",
+    "author": "Maksdroider",
+    "license": "CC BY-SA 4.0",
+    "matched": "Samsung Galaxy M35 5G"
+   }
+  },
+  "samsung-galaxy-f15-5g": {
+   "image": "/img/products/samsung-galaxy-f15-5g.jpg",
+   "credit": {
+    "file": "File:Samsung F15 5G screen.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Samsung_F15_5G_screen.jpg",
+    "author": "CSMention269",
+    "license": "CC BY-SA 4.0",
+    "matched": "Samsung Galaxy F15 5G"
+   }
+  },
+  "samsung-galaxy-tab-s10-ultra": {
+   "image": "/img/products/samsung-galaxy-tab-s10-ultra.png",
+   "credit": {
+    "file": "File:Tab S10 Ultra frontal image.png",
+    "source": "https://commons.wikimedia.org/wiki/File:Tab_S10_Ultra_frontal_image.png",
+    "author": "Hinothi1",
+    "license": "CC BY-SA 4.0",
+    "matched": "Samsung Galaxy Tab S10"
+   }
+  },
+  "samsung-galaxy-tab-s9-fe": {
+   "image": "/img/products/samsung-galaxy-tab-s9-fe.png",
+   "credit": {
+    "file": "File:Samsung Galaxy Tab S9.png",
+    "source": "https://commons.wikimedia.org/wiki/File:Samsung_Galaxy_Tab_S9.png",
+    "author": "AnVuong1222004 (11)",
+    "license": "CC BY-SA 4.0",
+    "matched": "Samsung Galaxy Tab S9"
+   }
+  },
+  "samsung-galaxy-tab-a9": null,
+  "samsung-galaxy-book4-pro": null,
+  "samsung-galaxy-book4": null,
+  "samsung-odyssey-g5-27-qhd-165hz": null,
+  "samsung-viewfinity-s8-32-4k": null,
+  "samsung-galaxy-watch7-44mm": null,
+  "samsung-galaxy-watch-ultra": null,
+  "samsung-galaxy-watch-fe": {
+   "image": "/img/products/samsung-galaxy-watch-fe.jpg",
+   "credit": {
+    "file": "File:SAMSUNG Galaxy Watch.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:SAMSUNG_Galaxy_Watch.jpg",
+    "author": "Ka Kit Pang",
+    "license": "Public domain",
+    "matched": "Samsung Galaxy Watch series"
+   }
+  },
+  "samsung-galaxy-buds3-pro": null,
+  "samsung-galaxy-buds3": null,
+  "samsung-galaxy-buds-fe": {
+   "image": "/img/products/samsung-galaxy-buds-fe.jpg",
+   "credit": {
+    "file": "File:Samsung Galaxy buds.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Samsung_Galaxy_buds.jpg",
+    "author": "Kārlis Dambrāns",
+    "license": "CC BY 2.0",
+    "matched": "Samsung Galaxy Buds"
+   }
+  },
+  "samsung-bespoke-jet-ai-cordless-vacuum": null,
+  "xiaomi-redmi-xiaomi-14t-pro": {
+   "image": "/img/products/xiaomi-redmi-xiaomi-14t-pro.jpg",
+   "credit": {
+    "file": "File:Xiaomi 14T Pro and Xiaomi 14T at the Ayala Malls Central Bloc (2025-01-09).jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Xiaomi_14T_Pro_and_Xiaomi_14T_at_the_Ayala_Malls_Central_Bloc_(2025-01-09).jpg",
+    "author": "Wide Awake!",
+    "license": "CC BY 4.0",
+    "matched": "Xiaomi 14T"
+   }
+  },
+  "xiaomi-redmi-xiaomi-14t": {
+   "image": "/img/products/xiaomi-redmi-xiaomi-14t.jpg",
+   "credit": {
+    "file": "File:Xiaomi 14T Pro and Xiaomi 14T at the Ayala Malls Central Bloc (2025-01-09).jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Xiaomi_14T_Pro_and_Xiaomi_14T_at_the_Ayala_Malls_Central_Bloc_(2025-01-09).jpg",
+    "author": "Wide Awake!",
+    "license": "CC BY 4.0",
+    "matched": "Xiaomi 14T"
+   }
+  },
+  "xiaomi-redmi-xiaomi-14-civi": {
+   "image": "/img/products/xiaomi-redmi-xiaomi-14-civi.jpg",
+   "credit": {
+    "file": "File:23116PN5BC.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:23116PN5BC.jpg",
+    "author": "HualinXMN",
+    "license": "CC BY-SA 4.0",
+    "matched": "Xiaomi 14"
+   }
+  },
+  "xiaomi-redmi-redmi-note-14-pro-5g": null,
+  "xiaomi-redmi-redmi-note-14-5g": null,
+  "xiaomi-redmi-redmi-13-5g": {
+   "image": "/img/products/xiaomi-redmi-redmi-13-5g.jpg",
+   "credit": {
+    "file": "File:Redmi 13 Product photography 05.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Redmi_13_Product_photography_05.jpg",
+    "author": "Wasiul Bahar",
+    "license": "CC BY-SA 4.0",
+    "matched": "Redmi 13"
+   }
+  },
+  "xiaomi-redmi-redmi-a4-5g": null,
+  "xiaomi-redmi-poco-x7-pro": null,
+  "xiaomi-redmi-poco-f6": null,
+  "xiaomi-redmi-poco-m7-pro-5g": null,
+  "xiaomi-redmi-xiaomi-pad-6": {
+   "image": "/img/products/xiaomi-redmi-xiaomi-pad-6.jpg",
+   "credit": {
+    "file": "File:Xiaomi Pad 6 display.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Xiaomi_Pad_6_display.jpg",
+    "author": "Myrat",
+    "license": "CC0",
+    "matched": "Xiaomi Pad 6"
+   }
+  },
+  "xiaomi-redmi-redmi-pad-pro": {
+   "image": "/img/products/xiaomi-redmi-redmi-pad-pro.jpg",
+   "credit": {
+    "file": "File:Redmi Pad Pro.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Redmi_Pad_Pro.jpg",
+    "author": "茅野ふたば",
+    "license": "CC BY-SA 4.0",
+    "matched": "Redmi Pad Pro"
+   }
+  },
+  "xiaomi-redmi-xiaomi-smart-band-9": null,
+  "xiaomi-redmi-redmi-watch-5-active": null,
+  "xiaomi-redmi-redmi-buds-6-pro": null,
+  "xiaomi-redmi-redmi-buds-5c": null,
+  "xiaomi-redmi-robot-vacuum-mop-2-pro": null,
+  "xiaomi-redmi-xiaomi-compact-hair-dryer-h101": null,
+  "oneplus-oneplus-13": {
+   "image": "/img/products/oneplus-oneplus-13.jpg",
+   "credit": {
+    "file": "File:OnePlus 13 back.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:OnePlus_13_back.jpg",
+    "author": "Maksdroider",
+    "license": "CC BY-SA 4.0",
+    "matched": "OnePlus 13"
+   }
+  },
+  "oneplus-oneplus-13r": {
+   "image": "/img/products/oneplus-oneplus-13r.jpg",
+   "credit": {
+    "file": "File:OnePlus 13R front.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:OnePlus_13R_front.jpg",
+    "author": "Maksdroider",
+    "license": "CC BY-SA 4.0",
+    "matched": "OnePlus 13R"
+   }
+  },
+  "oneplus-oneplus-12": null,
+  "oneplus-oneplus-12r": {
+   "image": "/img/products/oneplus-oneplus-12r.jpg",
+   "credit": {
+    "file": "File:OnePlus Ace 3 Black.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:OnePlus_Ace_3_Black.jpg",
+    "author": "X-SHLIED",
+    "license": "CC BY-SA 4.0",
+    "matched": "OnePlus 12R"
+   }
+  },
+  "oneplus-oneplus-nord-4": null,
+  "oneplus-oneplus-nord-ce4": null,
+  "oneplus-oneplus-nord-ce4-lite-5g": null,
+  "oneplus-oneplus-pad-2": null,
+  "oneplus-oneplus-pad-go": null,
+  "oneplus-oneplus-buds-3": null,
+  "oneplus-oneplus-nord-buds-3-pro": null,
+  "oneplus-oneplus-watch-2": null,
+  "realme-realme-gt-7-pro": null,
+  "realme-realme-14-pro-5g": null,
+  "realme-realme-13-pro-5g": null,
+  "realme-realme-p3-pro-5g": null,
+  "realme-realme-narzo-70-pro-5g": null,
+  "realme-realme-c65-5g": null,
+  "realme-realme-narzo-n61": null,
+  "realme-realme-pad-2": null,
+  "realme-realme-buds-air-6-pro": null,
+  "realme-realme-buds-t310": null,
+  "realme-realme-watch-s2": null,
+  "vivo-vivo-x200-pro": null,
+  "vivo-vivo-x200": null,
+  "vivo-vivo-v40-pro": null,
+  "vivo-vivo-v40": null,
+  "vivo-vivo-v50": null,
+  "vivo-vivo-t3-pro-5g": null,
+  "vivo-vivo-y200-5g": null,
+  "vivo-vivo-y28-5g": null,
+  "vivo-vivo-t3x-5g": null,
+  "vivo-vivo-pad-3-pro": null,
+  "vivo-vivo-tws-3e": null,
+  "oppo-oppo-find-x8": null,
+  "oppo-oppo-reno12-pro-5g": null,
+  "oppo-oppo-reno12-5g": null,
+  "oppo-oppo-f27-pro-5g": null,
+  "oppo-oppo-k12x-5g": null,
+  "oppo-oppo-a3x": null,
+  "oppo-oppo-a3-pro-5g": null,
+  "oppo-oppo-pad-2": null,
+  "oppo-oppo-enco-air3-pro": null,
+  "iqoo-iqoo-13": null,
+  "iqoo-iqoo-12": null,
+  "iqoo-iqoo-neo-9-pro": null,
+  "iqoo-iqoo-z9s-pro": null,
+  "iqoo-iqoo-z9x-5g": null,
+  "google-pixel-9-pro-xl": null,
+  "google-pixel-9-pro": null,
+  "google-pixel-9": null,
+  "google-pixel-9-pro-fold": {
+   "image": "/img/products/google-pixel-9-pro-fold.png",
+   "credit": {
+    "file": "File:Google Pixel 9 Pro Fold (Porcelain) unfolded.svg",
+    "source": "https://commons.wikimedia.org/wiki/File:Google_Pixel_9_Pro_Fold_(Porcelain)_unfolded.svg",
+    "author": "Mliu92",
+    "license": "CC BY-SA 4.0",
+    "matched": "Pixel 9 Pro Fold"
+   }
+  },
+  "google-pixel-8a": {
+   "image": "/img/products/google-pixel-8a.png",
+   "credit": {
+    "file": "File:Google Pixel 8a front.svg",
+    "source": "https://commons.wikimedia.org/wiki/File:Google_Pixel_8a_front.svg",
+    "author": "DM115Wiki",
+    "license": "CC BY-SA 4.0",
+    "matched": "Pixel 8a"
+   }
+  },
+  "google-pixel-8": null,
+  "google-pixel-watch-3-45mm": {
+   "image": "/img/products/google-pixel-watch-3-45mm.png",
+   "credit": {
+    "file": "File:Google Pixel Watch 3-41 (Champagne Gold + Hazel).svg",
+    "source": "https://commons.wikimedia.org/wiki/File:Google_Pixel_Watch_3-41_(Champagne_Gold_%2B_Hazel).svg",
+    "author": "Mliu92",
+    "license": "CC BY-SA 4.0",
+    "matched": "Pixel Watch 3"
+   }
+  },
+  "google-pixel-buds-pro-2": null,
+  "nothing-nothing-phone-3a-pro": null,
+  "nothing-nothing-phone-3a": null,
+  "nothing-nothing-phone-2a": null,
+  "nothing-cmf-phone-1": null,
+  "nothing-nothing-ear-a": null,
+  "nothing-nothing-ear": null,
+  "nothing-cmf-buds-pro-2": null,
+  "nothing-cmf-watch-pro-2": null,
+  "motorola-motorola-razr-50-ultra": null,
+  "motorola-motorola-razr-50": null,
+  "motorola-motorola-edge-50-pro": null,
+  "motorola-motorola-edge-50-fusion": null,
+  "motorola-moto-g85-5g": null,
+  "motorola-moto-g64-5g": null,
+  "motorola-moto-g45-5g": null,
+  "motorola-moto-tab-g70": null,
+  "infinix-infinix-gt-20-pro": null,
+  "infinix-infinix-zero-40-5g": null,
+  "infinix-infinix-note-40-pro-5g": null,
+  "infinix-infinix-hot-50-5g": null,
+  "infinix-infinix-smart-8-hd": null,
+  "infinix-infinix-inbook-y4-max": null,
+  "lava-lava-agni-3-5g": null,
+  "lava-lava-blaze-curve-5g": null,
+  "lava-lava-blaze-3-5g": null,
+  "lava-lava-yuva-star-2": null,
+  "lenovo-thinkpad-x1-carbon-gen-12": null,
+  "lenovo-thinkpad-e14-gen-5": null,
+  "lenovo-yoga-slim-7i-aura-edition": null,
+  "lenovo-ideapad-slim-3": null,
+  "lenovo-ideapad-slim-5": null,
+  "lenovo-loq-15iax9": null,
+  "lenovo-legion-5i-gen-9": null,
+  "lenovo-legion-pro-7i-gen-9": null,
+  "lenovo-lenovo-tab-p12": null,
+  "lenovo-lenovo-tab-m10-3rd-gen": null,
+  "lenovo-ideacentre-aio-3-24": null,
+  "lenovo-thinkcentre-neo-50s": null,
+  "lenovo-thinkvision-t24i-30-24": null,
+  "lenovo-legion-r27qe-27-qhd-180hz": null,
+  "dell-xps-13-9345-snapdragon-x-elite": null,
+  "dell-xps-14-9440": null,
+  "dell-inspiron-14-5440": null,
+  "dell-inspiron-15-3530": null,
+  "dell-latitude-5450": null,
+  "dell-vostro-3520": null,
+  "dell-alienware-m16-r2": null,
+  "dell-dell-g15-5530": null,
+  "dell-dell-s2425h-24-100hz": null,
+  "dell-dell-u2723qe-27-4k-usb-c-hub": null,
+  "dell-dell-g2724d-27-qhd-165hz": null,
+  "dell-inspiron-desktop-3030": null,
+  "dell-optiplex-7020-micro": null,
+  "hp-hp-spectre-x360-14": null,
+  "hp-hp-envy-x360-14": null,
+  "hp-hp-pavilion-15": null,
+  "hp-hp-15s": null,
+  "hp-hp-victus-15": null,
+  "hp-hp-omen-16": null,
+  "hp-hp-elitebook-840-g11": null,
+  "hp-hp-chromebook-14a": null,
+  "hp-hp-m24h-fhd-24": null,
+  "hp-hp-omen-27q-qhd": null,
+  "hp-hp-all-in-one-24-cr": null,
+  "asus-asus-zenbook-14-oled-ux3405": null,
+  "asus-asus-zenbook-s-14": null,
+  "asus-asus-vivobook-15-x1504": null,
+  "asus-asus-vivobook-s-15-oled": null,
+  "asus-asus-tuf-gaming-f15": null,
+  "asus-asus-rog-strix-g16": null,
+  "asus-asus-rog-zephyrus-g14": null,
+  "asus-asus-rog-ally-x": {
+   "image": "/img/products/asus-asus-rog-ally-x.jpg",
+   "credit": {
+    "file": "File:ROG ALLY - 11.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:ROG_ALLY_-_11.jpg",
+    "author": "KKPCW (Kyu3)",
+    "license": "CC BY-SA 4.0",
+    "matched": "Asus ROG Ally"
+   }
+  },
+  "asus-asus-proart-pa278qv-27": null,
+  "asus-asus-tuf-gaming-vg27aq-27": null,
+  "asus-asus-rog-phone-8-pro": null,
+  "acer-acer-aspire-5": null,
+  "acer-acer-aspire-lite-14": null,
+  "acer-acer-swift-go-14": null,
+  "acer-acer-nitro-v-15": null,
+  "acer-acer-predator-helios-neo-16": null,
+  "acer-acer-chromebook-spin-514": null,
+  "acer-acer-nitro-vg240y-24-165hz": null,
+  "acer-acer-kg271-27-100hz": null,
+  "acer-acer-aspire-c24-aio": null,
+  "msi-msi-thin-15-b13ve": null,
+  "msi-msi-katana-15-b13v": null,
+  "msi-msi-cyborg-15-a13vf": null,
+  "msi-msi-raider-ge78-hx": null,
+  "msi-msi-modern-14-c13m": null,
+  "msi-msi-g274qpf-qd-27-170hz": null,
+  "msi-msi-mag-275f-27": null,
+  "microsoft-surface-laptop-7-snapdragon-x-elite": null,
+  "microsoft-surface-pro-11": null,
+  "microsoft-xbox-series-x": {
+   "image": "/img/products/microsoft-xbox-series-x.png",
+   "credit": {
+    "file": "File:Xbox Series X S color.svg",
+    "source": "https://commons.wikimedia.org/wiki/File:Xbox_Series_X_S_color.svg",
+    "author": "Microsoft",
+    "license": "Public domain",
+    "matched": "Xbox Series X and Series S"
+   }
+  },
+  "microsoft-xbox-series-s": {
+   "image": "/img/products/microsoft-xbox-series-s.png",
+   "credit": {
+    "file": "File:Xbox Series X S color.svg",
+    "source": "https://commons.wikimedia.org/wiki/File:Xbox_Series_X_S_color.svg",
+    "author": "Microsoft",
+    "license": "Public domain",
+    "matched": "Xbox Series X and Series S"
+   }
+  },
+  "microsoft-xbox-series-x-digital": {
+   "image": "/img/products/microsoft-xbox-series-x-digital.png",
+   "credit": {
+    "file": "File:Xbox Series X S color.svg",
+    "source": "https://commons.wikimedia.org/wiki/File:Xbox_Series_X_S_color.svg",
+    "author": "Microsoft",
+    "license": "Public domain",
+    "matched": "Xbox Series X and Series S"
+   }
+  },
+  "sony-alpha-7-iv-body": null,
+  "sony-alpha-7c-ii-body": null,
+  "sony-alpha-6700-body": null,
+  "sony-zv-e10-ii-body": {
+   "image": "/img/products/sony-zv-e10-ii-body.jpg",
+   "credit": {
+    "file": "File:Sony ZV-E10 Mark II.tiff",
+    "source": "https://commons.wikimedia.org/wiki/File:Sony_ZV-E10_Mark_II.tiff",
+    "author": "PJ",
+    "license": "CC BY 4.0",
+    "matched": "Sony ZV-E10 II"
+   }
+  },
+  "sony-zv-1-ii": null,
+  "sony-playstation-5-slim-disc": {
+   "image": "/img/products/sony-playstation-5-slim-disc.png",
+   "credit": {
+    "file": "File:Black and white Playstation 5 base edition with controller.png",
+    "source": "https://commons.wikimedia.org/wiki/File:Black_and_white_Playstation_5_base_edition_with_controller.png",
+    "author": "Howardcorn33",
+    "license": "CC0",
+    "matched": "PlayStation 5"
+   }
+  },
+  "sony-playstation-5-slim-digital": {
+   "image": "/img/products/sony-playstation-5-slim-digital.png",
+   "credit": {
+    "file": "File:Black and white Playstation 5 base edition with controller.png",
+    "source": "https://commons.wikimedia.org/wiki/File:Black_and_white_Playstation_5_base_edition_with_controller.png",
+    "author": "Howardcorn33",
+    "license": "CC0",
+    "matched": "PlayStation 5"
+   }
+  },
+  "sony-playstation-5-pro": {
+   "image": "/img/products/sony-playstation-5-pro.png",
+   "credit": {
+    "file": "File:Black and white Playstation 5 base edition with controller.png",
+    "source": "https://commons.wikimedia.org/wiki/File:Black_and_white_Playstation_5_base_edition_with_controller.png",
+    "author": "Howardcorn33",
+    "license": "CC0",
+    "matched": "PlayStation 5"
+   }
+  },
+  "sony-dualsense-wireless-controller": null,
+  "sony-wh-1000xm5": null,
+  "sony-wh-ch720n": null,
+  "sony-wh-1000xm4": null,
+  "sony-wf-1000xm5": null,
+  "sony-wf-c700n": null,
+  "sony-linkbuds-s": null,
+  "sony-srs-xb100": null,
+  "sony-srs-xg300": null,
+  "sony-xperia-1-vi": null,
+  "lg-lg-ultragear-27gp850-b-27-qhd-165hz": null,
+  "lg-lg-27up850n-27-4k-usb-c": null,
+  "lg-lg-24mr400-24-fhd-ips": null,
+  "lg-lg-cordzero-a9-kompressor": null,
+  "panasonic-lumix-s5-ii-body": null,
+  "panasonic-lumix-g100d": null,
+  "panasonic-panasonic-eh-nd65-hair-dryer": null,
+  "philips-philips-tas4807b": null,
+  "philips-philips-tah8506-anc": null,
+  "philips-philips-tah4205": null,
+  "philips-philips-powerpro-compact-fc9352": null,
+  "philips-philips-hp8120-hair-dryer": null,
+  "philips-philips-bhd308-hair-dryer": null,
+  "philips-philips-bhd356-hair-dryer": null,
+  "bose-quietcomfort-ultra-headphones": null,
+  "bose-quietcomfort-headphones": null,
+  "bose-quietcomfort-45": null,
+  "bose-quietcomfort-ultra-earbuds": null,
+  "bose-quietcomfort-earbuds-2nd-gen": null,
+  "bose-soundlink-flex-2nd-gen": null,
+  "bose-soundlink-max": null,
+  "bose-soundlink-micro": null,
+  "jbl-jbl-charge-5": null,
+  "jbl-jbl-flip-6": null,
+  "jbl-jbl-go-3": null,
+  "jbl-jbl-xtreme-4": null,
+  "jbl-jbl-partybox-110": null,
+  "jbl-jbl-clip-5": null,
+  "jbl-jbl-tune-770nc": null,
+  "jbl-jbl-live-670nc": null,
+  "jbl-jbl-tune-510bt": null,
+  "jbl-jbl-tour-pro-3": null,
+  "jbl-jbl-wave-beam": null,
+  "jbl-jbl-tune-buds": null,
+  "boat-boat-airdopes-141": null,
+  "boat-boat-airdopes-311-pro": null,
+  "boat-boat-airdopes-supreme": null,
+  "boat-boat-nirvana-ion-anc": null,
+  "boat-boat-rockerz-450": null,
+  "boat-boat-rockerz-551-anc": null,
+  "boat-boat-nirvana-eutopia": null,
+  "boat-boat-stone-352": null,
+  "boat-boat-stone-1200": null,
+  "boat-boat-partypal-80": null,
+  "boat-boat-wave-call-3": null,
+  "boat-boat-lunar-connect-pro": null,
+  "noise-noise-colorfit-pro-5": null,
+  "noise-noise-pulse-3-max": null,
+  "noise-noise-luna-ring": null,
+  "noise-noise-buds-vs104-max": null,
+  "noise-noise-air-buds-pro-3": null,
+  "noise-noise-smart-band-2": null,
+  "noise-noise-two-wireless": null,
+  "sennheiser-momentum-4-wireless": null,
+  "sennheiser-accentum-wireless": null,
+  "sennheiser-hd-560s": null,
+  "sennheiser-momentum-true-wireless-4": null,
+  "sennheiser-cx-plus-true-wireless": null,
+  "canon-eos-r6-mark-ii-body": {
+   "image": "/img/products/canon-eos-r6-mark-ii-body.jpg",
+   "credit": {
+    "file": "File:Canon EOS R6 Mark II - by Henry Söderlund (52546794891).jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Canon_EOS_R6_Mark_II_-_by_Henry_S%C3%B6derlund_(52546794891).jpg",
+    "author": "Henry Söderlund from Helsinki, Finland",
+    "license": "CC BY 2.0",
+    "matched": "Canon EOS R6 Mark II"
+   }
+  },
+  "canon-eos-r8-body": {
+   "image": "/img/products/canon-eos-r8-body.jpg",
+   "credit": {
+    "file": "File:Canon EOS R8 27 may 2023c.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Canon_EOS_R8_27_may_2023c.jpg",
+    "author": "昼落ち",
+    "license": "CC BY-SA 4.0",
+    "matched": "Canon EOS R8"
+   }
+  },
+  "canon-eos-r10-body": {
+   "image": "/img/products/canon-eos-r10-body.jpg",
+   "credit": {
+    "file": "File:Canon EOS R10.tif",
+    "source": "https://commons.wikimedia.org/wiki/File:Canon_EOS_R10.tif",
+    "author": "PJ",
+    "license": "CC BY 4.0",
+    "matched": "Canon EOS R10"
+   }
+  },
+  "canon-eos-r50-18-45mm": null,
+  "canon-eos-200d-ii-18-55mm": null,
+  "canon-eos-1500d-18-55mm": null,
+  "canon-powershot-g7-x-mark-iii": {
+   "image": "/img/products/canon-powershot-g7-x-mark-iii.jpg",
+   "credit": {
+    "file": "File:Canon Powershot G7 X.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Canon_Powershot_G7_X.jpg",
+    "author": "GodeNehler",
+    "license": "CC BY-SA 4.0",
+    "matched": "Canon PowerShot G7 X"
+   }
+  },
+  "canon-eos-r100-18-45mm": null,
+  "nikon-z8-body": null,
+  "nikon-z6-iii-body": null,
+  "nikon-z5-ii-body": null,
+  "nikon-z50-ii-16-50mm": null,
+  "nikon-zfc-16-50mm": null,
+  "nikon-d7500-18-140mm": null,
+  "nikon-d3500-18-55mm": null,
+  "nikon-coolpix-p1000": {
+   "image": "/img/products/nikon-coolpix-p1000.jpg",
+   "credit": {
+    "file": "File:Nikon COOLPIX P1000.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Nikon_COOLPIX_P1000.jpg",
+    "author": "UBURobertoBH",
+    "license": "CC BY-SA 4.0",
+    "matched": "Nikon Coolpix P1000"
+   }
+  },
+  "gopro-gopro-hero13-black": null,
+  "gopro-gopro-hero12-black": null,
+  "gopro-gopro-hero-2024": null,
+  "gopro-gopro-max": null,
+  "ambrane-ambrane-dots-wave": null,
+  "amazfit-amazfit-gtr-4": null,
+  "amazfit-amazfit-balance": null,
+  "amazfit-amazfit-active-2": null,
+  "amazfit-amazfit-cheetah-pro": null,
+  "amazfit-amazfit-t-rex-3": null,
+  "amazfit-amazfit-band-7": null,
+  "fire-boltt-fire-boltt-ninja-call-pro-plus": null,
+  "fire-boltt-fire-boltt-phoenix-pro": null,
+  "fire-boltt-fire-boltt-cobra": null,
+  "fire-boltt-fire-boltt-zone-earbuds": null,
+  "garmin-garmin-forerunner-265": null,
+  "garmin-garmin-fenix-7-pro": null,
+  "garmin-garmin-venu-3": null,
+  "garmin-garmin-instinct-2": null,
+  "garmin-garmin-vivosmart-5": null,
+  "nintendo-nintendo-switch-oled": null,
+  "nintendo-nintendo-switch-v2": null,
+  "nintendo-nintendo-switch-lite": null,
+  "nintendo-nintendo-switch-2": null,
+  "dyson-dyson-v15-detect-absolute": null,
+  "dyson-dyson-v12-detect-slim": null,
+  "dyson-dyson-v8-absolute": null,
+  "dyson-dyson-gen5detect": null,
+  "dyson-dyson-supersonic-hd15": null,
+  "dyson-dyson-supersonic-nural": null,
+  "eureka-forbes-eureka-forbes-super-clean": null,
+  "eureka-forbes-eureka-forbes-quick-clean-dx": null,
+  "kent-kent-cordless-vacuum-cleaner": null,
+  "havells-havells-cordless-vacuum-vc-2": null,
+  "havells-havells-hd3201-hair-dryer": null,
+  "ecovacs-ecovacs-deebot-t30-pro-omni": null,
+  "ecovacs-ecovacs-deebot-n30-omni": null,
+  "ecovacs-ecovacs-deebot-n8-pro": null,
+  "roborock-roborock-q-revo": null,
+  "roborock-roborock-s8-pro-ultra": null,
+  "roborock-roborock-q8-max": null,
+  "roborock-roborock-q5-pro": null,
+  "agaro-agaro-hd-1120-hair-dryer": null,
+  "vega-vega-pro-touch-1800w-vhdp-02": null,
+  "vega-vega-blooming-air-1000w-vhdh-05": null,
+  "braun-braun-satin-hair-1-hd180": null
+ }
+}

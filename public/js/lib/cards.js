@@ -1,0 +1,8 @@
+import { html, inr, deviceArt, title } from './ui.js';
+export const catalogCard = (p, brandColor) => html`<a class="card hover pcard" href="#/products/${p.slug}">${deviceArt(p.category, brandColor, p.image, `${p.brandName} ${p.name}`)}
+  <div><span class="muted small">${p.brandName}</span><h3 style="font-size:1rem;margin:2px 0 4px">${p.name}</h3><span class="muted small">${title(p.category)}${p.launchYear ? ' · ' + p.launchYear : ''}</span></div>
+  <div class="price" style="margin-top:auto">${inr(p.mrp)} <span class="muted small" style="font-weight:500">MRP</span></div></a>`;
+export const refurbCard = (x) => html`<a class="card hover pcard" href="#/store/${x.id}">${deviceArt(x.category)}
+  <div><span class="pill ${x.grade === 'superb' ? 'lime' : ''}">${title(x.grade)}</span> ${x.batteryHealth ? html`<span class="pill">🔋 ${x.batteryHealth}%</span>` : ''}<h3 style="font-size:1rem;margin:8px 0 4px">${x.title.replace(/ \(Refurbished.*\)/, '')}</h3><span class="muted small">${[x.storage, x.ram, x.color].filter(Boolean).join(' · ')}</span></div>
+  <div style="margin-top:auto"><span class="price">${inr(x.price)}<s>${inr(x.mrp)}</s></span><div class="off">${x.discount}% off · ${x.warrantyMonths}-mo warranty</div>${x.stock <= 2 ? html`<span class="small" style="color:var(--warn)">Only ${x.stock} left</span>` : ''}</div></a>`;
+export const warrantyBadge = (w) => { const s = w?.status || 'unknown'; const cls = { active: 'ok', expiring: 'warn', expired: 'bad' }[s] || ''; const t = s === 'unknown' ? 'No warranty info' : s === 'expired' ? 'Warranty expired' : s === 'expiring' ? `Ends in ${w.daysLeft} day${w.daysLeft === 1 ? '' : 's'}` : `${w.daysLeft} days of warranty left`; return html`<span class="pill ${cls}">${t}</span>`; };

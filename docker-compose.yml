@@ -1,0 +1,23 @@
+services:
+  mongo:
+    image: mongo:7
+    restart: unless-stopped
+    volumes: [mongo-data:/data/db]
+    ports: ["27017:27017"]
+  app:
+    build: .
+    restart: unless-stopped
+    depends_on: [mongo]
+    environment:
+      MONGO_URI: mongodb://mongo:27017/ownora
+      JWT_SECRET: ${JWT_SECRET:-change-me-please-use-a-long-random-string}
+      NODE_ENV: production
+      PUBLIC_URL: ${PUBLIC_URL:-http://localhost:4000}
+      ADMIN_EMAIL: ${ADMIN_EMAIL:-admin@ownora.in}
+      ADMIN_PASSWORD: ${ADMIN_PASSWORD:-ChangeMe@12345}
+    ports: ["4000:4000"]
+    volumes: [uploads:/app/uploads]
+    command: sh -c "node src/seed/seed.js && node src/server.js"
+volumes:
+  mongo-data:
+  uploads:

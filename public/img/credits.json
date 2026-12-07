@@ -1,0 +1,1487 @@
+[
+ {
+  "type": "brand",
+  "slug": "apple",
+  "image": "/img/brands/apple.png",
+  "file": "File:Apple logo black.svg",
+  "source": "https://commons.wikimedia.org/wiki/File:Apple_logo_black.svg",
+  "author": "Original: Rob Janoff",
+  "license": "Public domain"
+ },
+ {
+  "type": "brand",
+  "slug": "samsung",
+  "image": "/img/brands/samsung.png",
+  "file": "File:Samsung wordmark.svg",
+  "source": "https://commons.wikimedia.org/wiki/File:Samsung_wordmark.svg",
+  "author": "Samsung",
+  "license": "Public domain"
+ },
+ {
+  "type": "brand",
+  "slug": "xiaomi",
+  "image": "/img/brands/xiaomi.png",
+  "file": "File:Xiaomi logo (2021-).svg",
+  "source": "https://commons.wikimedia.org/wiki/File:Xiaomi_logo_(2021-).svg",
+  "author": "Xiaomi",
+  "license": "Public domain"
+ },
+ {
+  "type": "brand",
+  "slug": "oneplus",
+  "image": "/img/brands/oneplus.png",
+  "file": "File:OP LU Reg 1L RGB red copy-01.svg",
+  "source": "https://commons.wikimedia.org/wiki/File:OP_LU_Reg_1L_RGB_red_copy-01.svg",
+  "author": "OnePlus",
+  "license": "Public domain"
+ },
+ {
+  "type": "brand",
+  "slug": "realme",
+  "image": "/img/brands/realme.png",
+  "file": "File:Realme logo SVG.svg",
+  "source": "https://commons.wikimedia.org/wiki/File:Realme_logo_SVG.svg",
+  "author": "Realme Chongqing Mobile Telecommunications Corp., Ltd.",
+  "license": "Public domain"
+ },
+ {
+  "type": "brand",
+  "slug": "vivo",
+  "image": "/img/brands/vivo.png",
+  "file": "File:Vivo Logo.svg",
+  "source": "https://commons.wikimedia.org/wiki/File:Vivo_Logo.svg",
+  "author": "NightFighter",
+  "license": "Public domain"
+ },
+ {
+  "type": "brand",
+  "slug": "oppo",
+  "image": "/img/brands/oppo.png",
+  "file": "File:OPPO LOGO 2019.svg",
+  "source": "https://commons.wikimedia.org/wiki/File:OPPO_LOGO_2019.svg",
+  "author": "Guandong Oppo Mobile Telecommunications Corp,. Ltd. Converted to SVG by User:Sushant savla as per request Commons:Graphic Lab/Illustration workshop#Realme and O",
+  "license": "Public domain"
+ },
+ {
+  "type": "brand",
+  "slug": "iqoo",
+  "image": "/img/brands/iqoo.png",
+  "file": "File:IQOO logo.svg",
+  "source": "https://commons.wikimedia.org/wiki/File:IQOO_logo.svg",
+  "author": "iQOO",
+  "license": "Public domain"
+ },
+ {
+  "type": "brand",
+  "slug": "google",
+  "image": "/img/brands/google.png",
+  "file": "File:Google 2026 logo.svg",
+  "source": "https://commons.wikimedia.org/wiki/File:Google_2026_logo.svg",
+  "author": "Google LLC",
+  "license": "Public domain"
+ },
+ {
+  "type": "brand",
+  "slug": "nothing",
+  "image": "/img/brands/nothing.png",
+  "file": "File:Nothing.svg",
+  "source": "https://commons.wikimedia.org/wiki/File:Nothing.svg",
+  "author": "Unknown",
+  "license": "Public domain"
+ },
+ {
+  "type": "brand",
+  "slug": "motorola",
+  "image": "/img/brands/motorola.png",
+  "file": "File:Motorola new logo.svg",
+  "source": "https://commons.wikimedia.org/wiki/File:Motorola_new_logo.svg",
+  "author": "Motorola Mobility (Lenovo)",
+  "license": "Public domain"
+ },
+ {
+  "type": "brand",
+  "slug": "infinix",
+  "image": "/img/brands/infinix.png",
+  "file": "File:Infinix logo.svg",
+  "source": "https://commons.wikimedia.org/wiki/File:Infinix_logo.svg",
+  "author": "Infinix Mobile",
+  "license": "Public domain"
+ },
+ {
+  "type": "brand",
+  "slug": "lava",
+  "image": "/img/brands/lava.png",
+  "file": "File:Lava International.svg",
+  "source": "https://commons.wikimedia.org/wiki/File:Lava_International.svg",
+  "author": "Lava International",
+  "license": "Public domain"
+ },
+ {
+  "type": "brand",
+  "slug": "lenovo",
+  "image": "/img/brands/lenovo.png",
+  "file": "File:Lenovo logo (2015 onwards) 2.svg",
+  "source": "https://commons.wikimedia.org/wiki/File:Lenovo_logo_(2015_onwards)_2.svg",
+  "author": "Lenovo Group",
+  "license": "Public domain"
+ },
+ {
+  "type": "brand",
+  "slug": "dell",
+  "image": "/img/brands/dell.png",
+  "file": "File:Dell logo 2016.svg",
+  "source": "https://commons.wikimedia.org/wiki/File:Dell_logo_2016.svg",
+  "author": "Brand Union Studio (NY)[1]",
+  "license": "Public domain"
+ },
+ {
+  "type": "brand",
+  "slug": "hp",
+  "image": "/img/brands/hp.png",
+  "file": "File:HP logo 2025.svg",
+  "source": "https://commons.wikimedia.org/wiki/File:HP_logo_2025.svg",
+  "author": "HP Inc.",
+  "license": "Public domain"
+ },
+ {
+  "type": "brand",
+  "slug": "asus",
+  "image": "/img/brands/asus.png",
+  "file": "File:Asus 31 Years.svg",
+  "source": "https://commons.wikimedia.org/wiki/File:Asus_31_Years.svg",
+  "author": "Asus, extracted by 17jiangz1",
+  "license": "Public domain"
+ },
+ {
+  "type": "brand",
+  "slug": "acer",
+  "image": "/img/brands/acer.png",
+  "file": "File:Acer Group 2012.svg",
+  "source": "https://commons.wikimedia.org/wiki/File:Acer_Group_2012.svg",
+  "author": "Acer Group",
+  "license": "Public domain"
+ },
+ {
+  "type": "brand",
+  "slug": "msi",
+  "image": "/img/brands/msi.png",
+  "source": "https://in.msi.com/",
+  "author": "MSI",
+  "license": "Trademark of MSI (site icon, used descriptively)"
+ },
+ {
+  "type": "brand",
+  "slug": "microsoft",
+  "image": "/img/brands/microsoft.png",
+  "file": "File:Microsoft logo (2012).svg",
+  "source": "https://commons.wikimedia.org/wiki/File:Microsoft_logo_(2012).svg",
+  "author": "Microsoft Corporation — Jason Wells",
+  "license": "Public domain"
+ },
+ {
+  "type": "brand",
+  "slug": "sony",
+  "image": "/img/brands/sony.png",
+  "file": "File:Sony Group logo.svg",
+  "source": "https://commons.wikimedia.org/wiki/File:Sony_Group_logo.svg",
+  "author": "Sony Group Corporation",
+  "license": "Public domain"
+ },
+ {
+  "type": "brand",
+  "slug": "lg",
+  "image": "/img/brands/lg.png",
+  "file": "File:LG Electronics logo 2015 (english).svg",
+  "source": "https://commons.wikimedia.org/wiki/File:LG_Electronics_logo_2015_(english).svg",
+  "author": "LG Electronics",
+  "license": "Public domain"
+ },
+ {
+  "type": "brand",
+  "slug": "panasonic",
+  "image": "/img/brands/panasonic.png",
+  "file": "File:Panasonic Group logo.svg",
+  "source": "https://commons.wikimedia.org/wiki/File:Panasonic_Group_logo.svg",
+  "author": "Panasonic Holdings Corporation",
+  "license": "Public domain"
+ },
+ {
+  "type": "brand",
+  "slug": "philips",
+  "image": "/img/brands/philips.png",
+  "file": "File:Philips shield (2013).svg",
+  "source": "https://commons.wikimedia.org/wiki/File:Philips_shield_(2013).svg",
+  "author": "Koninklijke Philips N.V.",
+  "license": "Public domain"
+ },
+ {
+  "type": "brand",
+  "slug": "tcl",
+  "image": "/img/brands/tcl.png",
+  "file": "File:Logo of the TCL Corporation.svg",
+  "source": "https://commons.wikimedia.org/wiki/File:Logo_of_the_TCL_Corporation.svg",
+  "author": "TCL Electronics",
+  "license": "Public domain"
+ },
+ {
+  "type": "brand",
+  "slug": "hisense",
+  "image": "/img/brands/hisense.png",
+  "file": "File:Hisense.svg",
+  "source": "https://commons.wikimedia.org/wiki/File:Hisense.svg",
+  "author": "HisenseHVAC",
+  "license": "Public domain"
+ },
+ {
+  "type": "brand",
+  "slug": "bose",
+  "image": "/img/brands/bose.png",
+  "file": "File:Bose logo.svg",
+  "source": "https://commons.wikimedia.org/wiki/File:Bose_logo.svg",
+  "author": "The original uploader was Vargklo at English Wikipedia.",
+  "license": "Public domain"
+ },
+ {
+  "type": "brand",
+  "slug": "jbl",
+  "image": "/img/brands/jbl.png",
+  "file": "File:JBL logo.svg",
+  "source": "https://commons.wikimedia.org/wiki/File:JBL_logo.svg",
+  "author": "JBL",
+  "license": "Public domain"
+ },
+ {
+  "type": "brand",
+  "slug": "noise",
+  "image": "/img/brands/noise.png",
+  "source": "https://www.gonoise.com/",
+  "author": "Noise",
+  "license": "Trademark of Noise (site icon, used descriptively)"
+ },
+ {
+  "type": "brand",
+  "slug": "sennheiser",
+  "image": "/img/brands/sennheiser.png",
+  "file": "File:Sennheiser logo (2019).svg",
+  "source": "https://commons.wikimedia.org/wiki/File:Sennheiser_logo_(2019).svg",
+  "author": "Sennheiser",
+  "license": "Public domain"
+ },
+ {
+  "type": "brand",
+  "slug": "canon",
+  "image": "/img/brands/canon.png",
+  "file": "File:Canon wordmark.svg",
+  "source": "https://commons.wikimedia.org/wiki/File:Canon_wordmark.svg",
+  "author": "Unknown",
+  "license": "Public domain"
+ },
+ {
+  "type": "brand",
+  "slug": "nikon",
+  "image": "/img/brands/nikon.png",
+  "file": "File:Nikon Logo.svg",
+  "source": "https://commons.wikimedia.org/wiki/File:Nikon_Logo.svg",
+  "author": "Nikon Corporation",
+  "license": "Public domain"
+ },
+ {
+  "type": "brand",
+  "slug": "gopro",
+  "image": "/img/brands/gopro.png",
+  "file": "File:GoPro logo light.svg",
+  "source": "https://commons.wikimedia.org/wiki/File:GoPro_logo_light.svg",
+  "author": "GoPro Inc.",
+  "license": "Public domain"
+ },
+ {
+  "type": "brand",
+  "slug": "epson",
+  "image": "/img/brands/epson.png",
+  "file": "File:Epson logo.svg",
+  "source": "https://commons.wikimedia.org/wiki/File:Epson_logo.svg",
+  "author": "Unknown",
+  "license": "Public domain"
+ },
+ {
+  "type": "brand",
+  "slug": "brother",
+  "image": "/img/brands/brother.png",
+  "file": "File:Brother logo.svg",
+  "source": "https://commons.wikimedia.org/wiki/File:Brother_logo.svg",
+  "author": "Mahdiour",
+  "license": "Public domain"
+ },
+ {
+  "type": "brand",
+  "slug": "tplink",
+  "image": "/img/brands/tplink.png",
+  "file": "File:TPLINK Logo 2.svg",
+  "source": "https://commons.wikimedia.org/wiki/File:TPLINK_Logo_2.svg",
+  "author": "TP-LINK",
+  "license": "Public domain"
+ },
+ {
+  "type": "brand",
+  "slug": "dlink",
+  "image": "/img/brands/dlink.png",
+  "file": "File:D-Link Logo Blue strap.svg",
+  "source": "https://commons.wikimedia.org/wiki/File:D-Link_Logo_Blue_strap.svg",
+  "author": "D-Link",
+  "license": "Public domain"
+ },
+ {
+  "type": "brand",
+  "slug": "ambrane",
+  "image": "/img/brands/ambrane.png",
+  "source": "https://www.ambraneindia.com/",
+  "author": "Ambrane",
+  "license": "Trademark of Ambrane (site icon, used descriptively)"
+ },
+ {
+  "type": "brand",
+  "slug": "garmin",
+  "image": "/img/brands/garmin.png",
+  "file": "File:Garmin logo 2006.svg",
+  "source": "https://commons.wikimedia.org/wiki/File:Garmin_logo_2006.svg",
+  "author": "Unknown authorUnknown author",
+  "license": "Public domain"
+ },
+ {
+  "type": "brand",
+  "slug": "nintendo",
+  "image": "/img/brands/nintendo.png",
+  "file": "File:Nintendo.svg",
+  "source": "https://commons.wikimedia.org/wiki/File:Nintendo.svg",
+  "author": "Nintendo",
+  "license": "Public domain"
+ },
+ {
+  "type": "brand",
+  "slug": "whirlpool",
+  "image": "/img/brands/whirlpool.png",
+  "file": "File:Whirlpool Corporation Logo (as of 2017).svg",
+  "source": "https://commons.wikimedia.org/wiki/File:Whirlpool_Corporation_Logo_(as_of_2017).svg",
+  "author": "Whirlpool Corporation",
+  "license": "Public domain"
+ },
+ {
+  "type": "brand",
+  "slug": "voltas",
+  "image": "/img/brands/voltas.png",
+  "file": "File:Voltas-Limited-Logo.png",
+  "source": "https://commons.wikimedia.org/wiki/File:Voltas-Limited-Logo.png",
+  "author": "Voltas",
+  "license": "Public domain"
+ },
+ {
+  "type": "brand",
+  "slug": "daikin",
+  "image": "/img/brands/daikin.png",
+  "file": "File:DAIKIN logo.svg",
+  "source": "https://commons.wikimedia.org/wiki/File:DAIKIN_logo.svg",
+  "author": "Daikin Industries",
+  "license": "Public domain"
+ },
+ {
+  "type": "brand",
+  "slug": "bluestar",
+  "image": "/img/brands/bluestar.png",
+  "source": "https://www.bluestarindia.com/",
+  "author": "Blue Star",
+  "license": "Trademark of Blue Star (site icon, used descriptively)"
+ },
+ {
+  "type": "brand",
+  "slug": "haier",
+  "image": "/img/brands/haier.png",
+  "file": "File:Haier logo.svg",
+  "source": "https://commons.wikimedia.org/wiki/File:Haier_logo.svg",
+  "author": "Haier",
+  "license": "Public domain"
+ },
+ {
+  "type": "brand",
+  "slug": "godrej",
+  "image": "/img/brands/godrej.png",
+  "file": "File:Godrej Logo.svg",
+  "source": "https://commons.wikimedia.org/wiki/File:Godrej_Logo.svg",
+  "author": "Globus",
+  "license": "Public domain"
+ },
+ {
+  "type": "brand",
+  "slug": "carrier",
+  "image": "/img/brands/carrier.png",
+  "file": "File:Logo of the Carrier Corporation.svg",
+  "source": "https://commons.wikimedia.org/wiki/File:Logo_of_the_Carrier_Corporation.svg",
+  "author": "Carrier Corporation",
+  "license": "Public domain"
+ },
+ {
+  "type": "brand",
+  "slug": "hitachi",
+  "image": "/img/brands/hitachi.png",
+  "file": "File:Hitachi 2025 logo.svg",
+  "source": "https://commons.wikimedia.org/wiki/File:Hitachi_2025_logo.svg",
+  "author": "Hitachi, Ltd.",
+  "license": "Public domain"
+ },
+ {
+  "type": "brand",
+  "slug": "bosch",
+  "image": "/img/brands/bosch.png",
+  "file": "File:Bosch-logo.svg",
+  "source": "https://commons.wikimedia.org/wiki/File:Bosch-logo.svg",
+  "author": "Robert BOSCH GmbH",
+  "license": "Public domain"
+ },
+ {
+  "type": "brand",
+  "slug": "dyson",
+  "image": "/img/brands/dyson.png",
+  "file": "File:Dyson logo.svg",
+  "source": "https://commons.wikimedia.org/wiki/File:Dyson_logo.svg",
+  "author": "Dyson, Vectorized by Kyle the hacker",
+  "license": "Public domain"
+ },
+ {
+  "type": "brand",
+  "slug": "havells",
+  "image": "/img/brands/havells.png",
+  "file": "File:Havells Logo.svg",
+  "source": "https://commons.wikimedia.org/wiki/File:Havells_Logo.svg",
+  "author": "Havells India Limited",
+  "license": "Public domain"
+ },
+ {
+  "type": "brand",
+  "slug": "ecovacs",
+  "image": "/img/brands/ecovacs.png",
+  "file": "File:ECOVACS ROBOTICS.png",
+  "source": "https://commons.wikimedia.org/wiki/File:ECOVACS_ROBOTICS.png",
+  "author": "ECOVACS ROBOTICS's Graphic Design Team",
+  "license": "Public domain"
+ },
+ {
+  "type": "brand",
+  "slug": "roborock",
+  "image": "/img/brands/roborock.png",
+  "file": "File:Roborock logo.svg",
+  "source": "https://commons.wikimedia.org/wiki/File:Roborock_logo.svg",
+  "author": "Beijing Roborock Technology Co. Ltd.",
+  "license": "Public domain"
+ },
+ {
+  "type": "brand",
+  "slug": "bajaj",
+  "image": "/img/brands/bajaj.png",
+  "source": "https://www.bajajelectricals.com/",
+  "author": "Bajaj Electricals",
+  "license": "Trademark of Bajaj Electricals (site icon, used descriptively)"
+ },
+ {
+  "type": "brand",
+  "slug": "crompton",
+  "image": "/img/brands/crompton.png",
+  "source": "https://www.crompton.co.in/",
+  "author": "Crompton",
+  "license": "Trademark of Crompton (site icon, used descriptively)"
+ },
+ {
+  "type": "brand",
+  "slug": "orient",
+  "image": "/img/brands/orient.png",
+  "source": "https://www.orientelectric.com/",
+  "author": "Orient Electric",
+  "license": "Trademark of Orient Electric (site icon, used descriptively)"
+ },
+ {
+  "type": "brand",
+  "slug": "usha",
+  "image": "/img/brands/usha.png",
+  "source": "https://www.usha.com/",
+  "author": "Usha",
+  "license": "Trademark of Usha (site icon, used descriptively)"
+ },
+ {
+  "type": "brand",
+  "slug": "atomberg",
+  "image": "/img/brands/atomberg.png",
+  "source": "https://atomberg.com/",
+  "author": "Atomberg",
+  "license": "Trademark of Atomberg (site icon, used descriptively)"
+ },
+ {
+  "type": "brand",
+  "slug": "aosmith",
+  "image": "/img/brands/aosmith.png",
+  "file": "File:AO Smith logo.svg",
+  "source": "https://commons.wikimedia.org/wiki/File:AO_Smith_logo.svg",
+  "author": "A. O. Smith",
+  "license": "Public domain"
+ },
+ {
+  "type": "brand",
+  "slug": "prestige",
+  "image": "/img/brands/prestige.png",
+  "source": "https://shop.ttkprestige.com/",
+  "author": "Prestige",
+  "license": "Trademark of Prestige (site icon, used descriptively)"
+ },
+ {
+  "type": "brand",
+  "slug": "pigeon",
+  "image": "/img/brands/pigeon.png",
+  "source": "https://www.stovekraft.com/",
+  "author": "Pigeon",
+  "license": "Trademark of Pigeon (site icon, used descriptively)"
+ },
+ {
+  "type": "brand",
+  "slug": "butterfly",
+  "image": "/img/brands/butterfly.png",
+  "source": "https://www.butterflyindia.com/",
+  "author": "Butterfly",
+  "license": "Trademark of Butterfly (site icon, used descriptively)"
+ },
+ {
+  "type": "brand",
+  "slug": "preethi",
+  "image": "/img/brands/preethi.png",
+  "source": "https://www.preethi.in/",
+  "author": "Preethi",
+  "license": "Trademark of Preethi (site icon, used descriptively)"
+ },
+ {
+  "type": "brand",
+  "slug": "morphyrichards",
+  "image": "/img/brands/morphyrichards.png",
+  "source": "https://www.morphyrichardsindia.com/",
+  "author": "Morphy Richards",
+  "license": "Trademark of Morphy Richards (site icon, used descriptively)"
+ },
+ {
+  "type": "brand",
+  "slug": "agaro",
+  "image": "/img/brands/agaro.png",
+  "source": "https://agarolifestyle.com/",
+  "author": "AGARO",
+  "license": "Trademark of AGARO (site icon, used descriptively)"
+ },
+ {
+  "type": "brand",
+  "slug": "faber",
+  "image": "/img/brands/faber.png",
+  "source": "https://www.faberindia.com/",
+  "author": "Faber",
+  "license": "Trademark of Faber (site icon, used descriptively)"
+ },
+ {
+  "type": "brand",
+  "slug": "glen",
+  "image": "/img/brands/glen.png",
+  "source": "https://www.glenindia.com/",
+  "author": "Glen",
+  "license": "Trademark of Glen (site icon, used descriptively)"
+ },
+ {
+  "type": "brand",
+  "slug": "braun",
+  "image": "/img/brands/braun.png",
+  "file": "File:Braun logo 1990er.svg",
+  "source": "https://commons.wikimedia.org/wiki/File:Braun_logo_1990er.svg",
+  "author": "Braun",
+  "license": "Public domain"
+ },
+ {
+  "type": "brand",
+  "slug": "lloyd",
+  "image": "/img/brands/lloyd.png",
+  "source": "https://www.mylloyd.com/",
+  "author": "Lloyd",
+  "license": "Trademark of Lloyd (site icon, used descriptively)"
+ },
+ {
+  "type": "brand",
+  "slug": "thomson",
+  "image": "/img/brands/thomson.png",
+  "file": "File:Vantiva-logo.png",
+  "source": "https://commons.wikimedia.org/wiki/File:Vantiva-logo.png",
+  "author": "Vantiva",
+  "license": "CC BY-SA 4.0"
+ },
+ {
+  "type": "category",
+  "slug": "smartphones",
+  "image": "/img/categories/smartphones.jpg",
+  "file": "File:Wikipedia homepage on a large Android phone, 2015-04-16.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Wikipedia_homepage_on_a_large_Android_phone,_2015-04-16.jpg",
+  "author": "Sage Ross",
+  "license": "CC BY-SA 4.0"
+ },
+ {
+  "type": "category",
+  "slug": "tablets",
+  "image": "/img/categories/tablets.jpg",
+  "file": "File:12.9 iPad Pro 1st Gen And Galaxy Tab S8 Ultra Size Comparison.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:12.9_iPad_Pro_1st_Gen_And_Galaxy_Tab_S8_Ultra_Size_Comparison.jpg",
+  "author": "Dylan240",
+  "license": "CC0"
+ },
+ {
+  "type": "category",
+  "slug": "laptops",
+  "image": "/img/categories/laptops.jpg",
+  "file": "File:Laptop collage.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Laptop_collage.jpg",
+  "author": "Top left: PremeditatedTop right: Tom PageBottom left and right: Maurizio Pesce",
+  "license": "CC BY 2.0"
+ },
+ {
+  "type": "category",
+  "slug": "desktops",
+  "image": "/img/categories/desktops.png",
+  "file": "File:Desktop computer system diagram (English).svg",
+  "source": "https://commons.wikimedia.org/wiki/File:Desktop_computer_system_diagram_(English).svg",
+  "author": "Photograph: kjarrett on Flickr",
+  "license": "CC BY 2.0"
+ },
+ {
+  "type": "category",
+  "slug": "monitors",
+  "image": "/img/categories/monitors.png",
+  "file": "File:MonitorLCDlcd.svg",
+  "source": "https://commons.wikimedia.org/wiki/File:MonitorLCDlcd.svg",
+  "author": "Михајло Анђелковић (original picture), modification: Mielon",
+  "license": "CC BY-SA 3.0"
+ },
+ {
+  "type": "category",
+  "slug": "printers",
+  "image": "/img/categories/printers.jpg",
+  "file": "File:HP Laserjet 5 DN 1.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:HP_Laserjet_5_DN_1.jpg",
+  "author": "Thiemo Schuff",
+  "license": "CC BY-SA 3.0 de"
+ },
+ {
+  "type": "category",
+  "slug": "smartwatches",
+  "image": "/img/categories/smartwatches.jpg",
+  "file": "File:Samsung Galaxy Watch.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Samsung_Galaxy_Watch.jpg",
+  "author": "User natchayapong from Pixabay.com",
+  "license": "CC0"
+ },
+ {
+  "type": "category",
+  "slug": "fitness-bands",
+  "image": "/img/categories/fitness-bands.jpg",
+  "file": "File:Charge 3 (cropped).jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Charge_3_(cropped).jpg",
+  "author": "Vemerce",
+  "license": "CC BY-SA 4.0"
+ },
+ {
+  "type": "category",
+  "slug": "earbuds",
+  "image": "/img/categories/earbuds.jpg",
+  "file": "File:Słuchawki referencyjne K-701 firmy AKG.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:S%C5%82uchawki_referencyjne_K-701_firmy_AKG.jpg",
+  "author": "http://muzyczny.pl",
+  "license": "CC BY-SA 4.0"
+ },
+ {
+  "type": "category",
+  "slug": "headphones",
+  "image": "/img/categories/headphones.jpg",
+  "file": "File:Słuchawki referencyjne K-701 firmy AKG.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:S%C5%82uchawki_referencyjne_K-701_firmy_AKG.jpg",
+  "author": "http://muzyczny.pl",
+  "license": "CC BY-SA 4.0"
+ },
+ {
+  "type": "category",
+  "slug": "speakers",
+  "image": "/img/categories/speakers.jpg",
+  "file": "File:JBL Flip 3 bluetooth speaker (DSCF2653).jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:JBL_Flip_3_bluetooth_speaker_(DSCF2653).jpg",
+  "author": "Trougnouf",
+  "license": "CC BY 4.0"
+ },
+ {
+  "type": "category",
+  "slug": "soundbars",
+  "image": "/img/categories/soundbars.jpg",
+  "file": "File:LG LAS260B Soundbar.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:LG_LAS260B_Soundbar.jpg",
+  "author": "Santeri Viinamäki",
+  "license": "CC BY-SA 4.0"
+ },
+ {
+  "type": "category",
+  "slug": "tvs",
+  "image": "/img/categories/tvs.jpg",
+  "file": "File:Museum für Kommunikation - Depot Heusenstamm - Technik 12 - Flickr - KlausNahr.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Museum_f%C3%BCr_Kommunikation_-_Depot_Heusenstamm_-_Technik_12_-_Flickr_-_KlausNahr.jpg",
+  "author": "Klaus Nahr from Germany",
+  "license": "CC BY-SA 2.0"
+ },
+ {
+  "type": "category",
+  "slug": "cameras",
+  "image": "/img/categories/cameras.jpg",
+  "file": "File:Canon EOS-5D vs EOS-M.JPG",
+  "source": "https://commons.wikimedia.org/wiki/File:Canon_EOS-5D_vs_EOS-M.JPG",
+  "author": "35mm",
+  "license": "CC BY-SA 3.0"
+ },
+ {
+  "type": "category",
+  "slug": "action-cameras",
+  "image": "/img/categories/action-cameras.jpg",
+  "file": "File:Mark Schulze Helmet Cam.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Mark_Schulze_Helmet_Cam.jpg",
+  "author": "Pattymooney",
+  "license": "CC BY-SA 3.0"
+ },
+ {
+  "type": "category",
+  "slug": "gaming-consoles",
+  "image": "/img/categories/gaming-consoles.jpg",
+  "file": "File:Magnavox-Odyssey-Console-Set.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Magnavox-Odyssey-Console-Set.jpg",
+  "author": "Evan-Amos",
+  "license": "Public domain"
+ },
+ {
+  "type": "category",
+  "slug": "routers",
+  "image": "/img/categories/routers.jpg",
+  "file": "File:D-Link DI-524.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:D-Link_DI-524.jpg",
+  "author": "Weihao Chiu @ Chinese Wikipedia",
+  "license": "CC BY-SA 3.0"
+ },
+ {
+  "type": "category",
+  "slug": "power-banks",
+  "image": "/img/categories/power-banks.jpg",
+  "file": "File:Acp tzero dsc00309.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Acp_tzero_dsc00309.jpg",
+  "author": "User D0li0 on en.wikipedia",
+  "license": "CC BY-SA 3.0"
+ },
+ {
+  "type": "category",
+  "slug": "air-conditioners",
+  "image": "/img/categories/air-conditioners.jpg",
+  "file": "File:MITSUBISHI ELECTRIC WINDOW TYPE AIR CONDITIONER OUTDOOR UNIT.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:MITSUBISHI_ELECTRIC_WINDOW_TYPE_AIR_CONDITIONER_OUTDOOR_UNIT.jpg",
+  "author": "Dinkun Chen",
+  "license": "CC BY-SA 4.0"
+ },
+ {
+  "type": "category",
+  "slug": "refrigerators",
+  "image": "/img/categories/refrigerators.jpg",
+  "file": "File:Open refrigerator with food at night.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Open_refrigerator_with_food_at_night.jpg",
+  "author": "W.carter",
+  "license": "CC BY-SA 4.0"
+ },
+ {
+  "type": "category",
+  "slug": "washing-machines",
+  "image": "/img/categories/washing-machines.jpg",
+  "file": "File:LG 드럼세탁기와 식기세척기, 영국서 물사용 효율 최우수 제품 수상.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:LG_%EB%93%9C%EB%9F%BC%EC%84%B8%ED%83%81%EA%B8%B0%EC%99%80_%EC%8B%9D%EA%B8%B0%EC%84%B8%EC%B2%99%EA%B8%B0,_%EC%98%81%EA%B5%AD%EC%84%9C_%EB%AC%BC%EC%82%AC%EC%9A%A9_%ED%9A%A8%EC%9C%A8_%EC%B5%9C%EC%9A%B0%EC%88%98_%EC%A0%9C%ED%92%88_%EC%88%98%EC%83%81.jpg",
+  "author": "LG전자",
+  "license": "CC BY 2.0"
+ },
+ {
+  "type": "category",
+  "slug": "microwave-ovens",
+  "image": "/img/categories/microwave-ovens.jpg",
+  "file": "File:Panasonic NN-SD69LS 20220410.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Panasonic_NN-SD69LS_20220410.jpg",
+  "author": "Mrbeastmodeallday",
+  "license": "CC BY-SA 4.0"
+ },
+ {
+  "type": "category",
+  "slug": "vacuum-cleaners",
+  "image": "/img/categories/vacuum-cleaners.jpg",
+  "file": "File:Numatic Henry vacuum cleaner (3308986870) (cropped).jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Numatic_Henry_vacuum_cleaner_(3308986870)_(cropped).jpg",
+  "author": "Tnarik Innael from London",
+  "license": "CC BY-SA 2.0"
+ },
+ {
+  "type": "category",
+  "slug": "air-coolers",
+  "image": "/img/categories/air-coolers.jpg",
+  "file": "File:Tools 4 Water 002.JPG",
+  "source": "https://commons.wikimedia.org/wiki/File:Tools_4_Water_002.JPG",
+  "author": "لا روسا",
+  "license": "CC BY-SA 4.0"
+ },
+ {
+  "type": "category",
+  "slug": "ceiling-fans",
+  "image": "/img/categories/ceiling-fans.png",
+  "file": "File:Ventilatore a soffitto (3).png",
+  "source": "https://commons.wikimedia.org/wiki/File:Ventilatore_a_soffitto_(3).png",
+  "author": "Antonio Mette",
+  "license": "CC BY-SA 4.0"
+ },
+ {
+  "type": "category",
+  "slug": "water-heaters",
+  "image": "/img/categories/water-heaters.jpg",
+  "file": "File:Natural gas storage water heater.gif",
+  "source": "https://commons.wikimedia.org/wiki/File:Natural_gas_storage_water_heater.gif",
+  "author": "US Department of Energy",
+  "license": "Public domain"
+ },
+ {
+  "type": "category",
+  "slug": "room-heaters",
+  "image": "/img/categories/room-heaters.jpg",
+  "file": "File:Carbon heater.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Carbon_heater.jpg",
+  "author": "aquila2664",
+  "license": "CC BY 2.5"
+ },
+ {
+  "type": "category",
+  "slug": "irons",
+  "image": "/img/categories/irons.jpg",
+  "file": "File:Teal and white electric steam iron - side view.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Teal_and_white_electric_steam_iron_-_side_view.jpg",
+  "author": "Sokolikmawwer0",
+  "license": "CC BY-SA 3.0"
+ },
+ {
+  "type": "category",
+  "slug": "dishwashers",
+  "image": "/img/categories/dishwashers.jpg",
+  "file": "File:Dishwasher with dishes.JPG",
+  "source": "https://commons.wikimedia.org/wiki/File:Dishwasher_with_dishes.JPG",
+  "author": "No machine-readable author provided. Piotrus assumed (based on copyright claims).",
+  "license": "CC BY-SA 3.0"
+ },
+ {
+  "type": "category",
+  "slug": "air-fryers",
+  "image": "/img/categories/air-fryers.jpg",
+  "file": "File:Tabletop convection oven.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Tabletop_convection_oven.jpg",
+  "author": "Bagoto",
+  "license": "CC BY-SA 4.0"
+ },
+ {
+  "type": "category",
+  "slug": "electric-kettles",
+  "image": "/img/categories/electric-kettles.jpg",
+  "file": "File:Bernadotte Wasserkessel.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Bernadotte_Wasserkessel.jpg",
+  "author": "Holger Ellgaard",
+  "license": "CC BY-SA 3.0"
+ },
+ {
+  "type": "category",
+  "slug": "induction-cooktops",
+  "image": "/img/categories/induction-cooktops.jpg",
+  "file": "File:Kookplaat inductie.JPG",
+  "source": "https://commons.wikimedia.org/wiki/File:Kookplaat_inductie.JPG",
+  "author": "Erik1980 at Dutch Wikipedia",
+  "license": "CC BY-SA 3.0"
+ },
+ {
+  "type": "category",
+  "slug": "kitchen-chimneys",
+  "image": "/img/categories/kitchen-chimneys.jpg",
+  "file": "File:Extractor-hood.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Extractor-hood.jpg",
+  "author": "http://en.wikipedia.org/wiki/User:Iain",
+  "license": "Copyrighted free use"
+ },
+ {
+  "type": "category",
+  "slug": "otg-ovens",
+  "image": "/img/categories/otg-ovens.jpg",
+  "file": "File:Consumer Reports - Hamilton Beach Digital toaster.tiff",
+  "source": "https://commons.wikimedia.org/wiki/File:Consumer_Reports_-_Hamilton_Beach_Digital_toaster.tiff",
+  "author": "Consumer Reports",
+  "license": "CC BY-SA 4.0"
+ },
+ {
+  "type": "category",
+  "slug": "hair-dryers",
+  "image": "/img/categories/hair-dryers.jpg",
+  "file": "File:Hairdryer 20101109.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Hairdryer_20101109.jpg",
+  "author": "Batholith (talk)",
+  "license": "Public domain"
+ },
+ {
+  "type": "category",
+  "slug": "hair-straighteners",
+  "image": "/img/categories/hair-straighteners.jpg",
+  "file": "File:Brennschere, Brennzange.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Brennschere,_Brennzange.jpg",
+  "author": "Peng 11:41, 27 October 2007 (UTC) kopiert von Krünitz Oeconomische Encyclopädie",
+  "license": "Public domain"
+ },
+ {
+  "type": "category",
+  "slug": "trimmers",
+  "image": "/img/categories/trimmers.jpg",
+  "file": "File:Philips Norelco 9700 Rotary Electric Shaver (30973817280).jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Philips_Norelco_9700_Rotary_Electric_Shaver_(30973817280).jpg",
+  "author": "moo.review",
+  "license": "CC BY 2.0"
+ },
+ {
+  "type": "product",
+  "slug": "apple-iphone-16-pro-max",
+  "image": "/img/products/apple-iphone-16-pro-max.png",
+  "file": "File:IPhone 16 Pro Vector.svg",
+  "source": "https://commons.wikimedia.org/wiki/File:IPhone_16_Pro_Vector.svg",
+  "author": "Rafael Fernandez",
+  "license": "CC BY-SA 4.0",
+  "matched": "IPhone 16 Pro"
+ },
+ {
+  "type": "product",
+  "slug": "apple-iphone-16-pro",
+  "image": "/img/products/apple-iphone-16-pro.png",
+  "file": "File:IPhone 16 Pro Vector.svg",
+  "source": "https://commons.wikimedia.org/wiki/File:IPhone_16_Pro_Vector.svg",
+  "author": "Rafael Fernandez",
+  "license": "CC BY-SA 4.0",
+  "matched": "IPhone 16 Pro"
+ },
+ {
+  "type": "product",
+  "slug": "apple-iphone-16",
+  "image": "/img/products/apple-iphone-16.png",
+  "file": "File:IPhone 16 Vector.svg",
+  "source": "https://commons.wikimedia.org/wiki/File:IPhone_16_Vector.svg",
+  "author": "Rafael Fernandez",
+  "license": "CC BY-SA 4.0",
+  "matched": "IPhone 16"
+ },
+ {
+  "type": "product",
+  "slug": "apple-iphone-16-plus",
+  "image": "/img/products/apple-iphone-16-plus.png",
+  "file": "File:IPhone 16 Vector.svg",
+  "source": "https://commons.wikimedia.org/wiki/File:IPhone_16_Vector.svg",
+  "author": "Rafael Fernandez",
+  "license": "CC BY-SA 4.0",
+  "matched": "IPhone 16"
+ },
+ {
+  "type": "product",
+  "slug": "apple-iphone-16e",
+  "image": "/img/products/apple-iphone-16e.png",
+  "file": "File:IPhone 16e Vector.svg",
+  "source": "https://commons.wikimedia.org/wiki/File:IPhone_16e_Vector.svg",
+  "author": "Rafael Fernandez",
+  "license": "CC BY-SA 4.0",
+  "matched": "IPhone 16e"
+ },
+ {
+  "type": "product",
+  "slug": "apple-iphone-15",
+  "image": "/img/products/apple-iphone-15.png",
+  "file": "File:IPhone 15 Vector.svg",
+  "source": "https://commons.wikimedia.org/wiki/File:IPhone_15_Vector.svg",
+  "author": "Rafael Fernandez",
+  "license": "CC BY-SA 4.0",
+  "matched": "IPhone 15"
+ },
+ {
+  "type": "product",
+  "slug": "apple-iphone-14",
+  "image": "/img/products/apple-iphone-14.png",
+  "file": "File:IPhone 14 vector.svg",
+  "source": "https://commons.wikimedia.org/wiki/File:IPhone_14_vector.svg",
+  "author": "Rafael Fernandez",
+  "license": "CC BY-SA 4.0",
+  "matched": "IPhone 14"
+ },
+ {
+  "type": "product",
+  "slug": "apple-iphone-13",
+  "image": "/img/products/apple-iphone-13.png",
+  "file": "File:IPhone 13 vector.svg",
+  "source": "https://commons.wikimedia.org/wiki/File:IPhone_13_vector.svg",
+  "author": "Rafael Fernandez",
+  "license": "CC BY-SA 4.0",
+  "matched": "IPhone 13"
+ },
+ {
+  "type": "product",
+  "slug": "apple-ipad-pro-13-m4",
+  "image": "/img/products/apple-ipad-pro-13-m4.jpg",
+  "file": "File:Wikipedia on iPad Pro.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Wikipedia_on_iPad_Pro.jpg",
+  "author": "彭家杰",
+  "license": "CC BY-SA 4.0",
+  "matched": "IPad Pro"
+ },
+ {
+  "type": "product",
+  "slug": "apple-ipad-air-11-m2",
+  "image": "/img/products/apple-ipad-air-11-m2.jpg",
+  "file": "File:IPad Air 2020 (51012790753).jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:IPad_Air_2020_(51012790753).jpg",
+  "author": "ajay_suresh",
+  "license": "CC BY 2.0",
+  "matched": "IPad Air"
+ },
+ {
+  "type": "product",
+  "slug": "apple-ipad-mini-a17-pro",
+  "image": "/img/products/apple-ipad-mini-a17-pro.png",
+  "file": "File:IPad Mini.png",
+  "source": "https://commons.wikimedia.org/wiki/File:IPad_Mini.png",
+  "author": "KK IN HK",
+  "license": "CC BY-SA 4.0",
+  "matched": "IPad Mini"
+ },
+ {
+  "type": "product",
+  "slug": "apple-macbook-air-13-m3",
+  "image": "/img/products/apple-macbook-air-13-m3.jpg",
+  "file": "File:Macbook Air 15 inch - 2 (blurred).jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Macbook_Air_15_inch_-_2_(blurred).jpg",
+  "author": "User:KKPCW",
+  "license": "CC BY-SA 4.0",
+  "matched": "MacBook Air"
+ },
+ {
+  "type": "product",
+  "slug": "apple-macbook-air-15-m3",
+  "image": "/img/products/apple-macbook-air-15-m3.jpg",
+  "file": "File:Macbook Air 15 inch - 2 (blurred).jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Macbook_Air_15_inch_-_2_(blurred).jpg",
+  "author": "User:KKPCW",
+  "license": "CC BY-SA 4.0",
+  "matched": "MacBook Air"
+ },
+ {
+  "type": "product",
+  "slug": "apple-macbook-pro-14-m4",
+  "image": "/img/products/apple-macbook-pro-14-m4.jpg",
+  "file": "File:MacBook Pro 16 (M1 Pro, 2021) - Wikipedia.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:MacBook_Pro_16_(M1_Pro,_2021)_-_Wikipedia.jpg",
+  "author": "Premeditated",
+  "license": "CC BY-SA 4.0",
+  "matched": "MacBook Pro"
+ },
+ {
+  "type": "product",
+  "slug": "apple-macbook-pro-16-m4-pro",
+  "image": "/img/products/apple-macbook-pro-16-m4-pro.jpg",
+  "file": "File:MacBook Pro 16 (M1 Pro, 2021) - Wikipedia.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:MacBook_Pro_16_(M1_Pro,_2021)_-_Wikipedia.jpg",
+  "author": "Premeditated",
+  "license": "CC BY-SA 4.0",
+  "matched": "MacBook Pro"
+ },
+ {
+  "type": "product",
+  "slug": "apple-macbook-air-13-m1",
+  "image": "/img/products/apple-macbook-air-13-m1.jpg",
+  "file": "File:Macbook Air 15 inch - 2 (blurred).jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Macbook_Air_15_inch_-_2_(blurred).jpg",
+  "author": "User:KKPCW",
+  "license": "CC BY-SA 4.0",
+  "matched": "MacBook Air"
+ },
+ {
+  "type": "product",
+  "slug": "apple-mac-mini-m4",
+  "image": "/img/products/apple-mac-mini-m4.png",
+  "file": "File:Apple Mac Mini M4.svg",
+  "source": "https://commons.wikimedia.org/wiki/File:Apple_Mac_Mini_M4.svg",
+  "author": "LoMit",
+  "license": "CC0",
+  "matched": "Mac Mini"
+ },
+ {
+  "type": "product",
+  "slug": "apple-airpods-pro-2nd-gen-usb-c",
+  "image": "/img/products/apple-airpods-pro-2nd-gen-usb-c.jpg",
+  "file": "File:AirPods Pro 3 with case.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:AirPods_Pro_3_with_case.jpg",
+  "author": "Auggie G",
+  "license": "CC BY 3.0",
+  "matched": "AirPods Pro"
+ },
+ {
+  "type": "product",
+  "slug": "apple-airpods-max-usb-c",
+  "image": "/img/products/apple-airpods-max-usb-c.jpg",
+  "file": "File:Apple airpods max 1.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Apple_airpods_max_1.jpg",
+  "author": "Arne Müseler",
+  "license": "CC BY-SA 3.0 de",
+  "matched": "AirPods Max"
+ },
+ {
+  "type": "product",
+  "slug": "samsung-galaxy-s24-fe",
+  "image": "/img/products/samsung-galaxy-s24-fe.jpg",
+  "file": "File:Samsung Galaxy S24, Sperrbildschirm.JPG",
+  "source": "https://commons.wikimedia.org/wiki/File:Samsung_Galaxy_S24,_Sperrbildschirm.JPG",
+  "author": "C.Stadler/Bwag",
+  "license": "CC BY-SA 4.0",
+  "matched": "Samsung Galaxy S24"
+ },
+ {
+  "type": "product",
+  "slug": "samsung-galaxy-a56-5g",
+  "image": "/img/products/samsung-galaxy-a56-5g.jpg",
+  "file": "File:Samsung Galaxy A56 5G 2025.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Samsung_Galaxy_A56_5G_2025.jpg",
+  "author": "Captainmorlypogi1959",
+  "license": "CC BY-SA 4.0",
+  "matched": "Samsung Galaxy A56 5G"
+ },
+ {
+  "type": "product",
+  "slug": "samsung-galaxy-a36-5g",
+  "image": "/img/products/samsung-galaxy-a36-5g.jpg",
+  "file": "File:Samsung Galaxy A36 5G 2025.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Samsung_Galaxy_A36_5G_2025.jpg",
+  "author": "Captainmorlypogi1959",
+  "license": "CC BY-SA 4.0",
+  "matched": "Samsung Galaxy A36 5G"
+ },
+ {
+  "type": "product",
+  "slug": "samsung-galaxy-a16-5g",
+  "image": "/img/products/samsung-galaxy-a16-5g.jpg",
+  "file": "File:Samsung Galaxy A16 5G 2025.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Samsung_Galaxy_A16_5G_2025.jpg",
+  "author": "Captainmorlypogi1959",
+  "license": "CC BY-SA 4.0",
+  "matched": "Samsung Galaxy A16"
+ },
+ {
+  "type": "product",
+  "slug": "samsung-galaxy-m35-5g",
+  "image": "/img/products/samsung-galaxy-m35-5g.jpg",
+  "file": "File:Galaxy M35 front.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Galaxy_M35_front.jpg",
+  "author": "Maksdroider",
+  "license": "CC BY-SA 4.0",
+  "matched": "Samsung Galaxy M35 5G"
+ },
+ {
+  "type": "product",
+  "slug": "samsung-galaxy-f15-5g",
+  "image": "/img/products/samsung-galaxy-f15-5g.jpg",
+  "file": "File:Samsung F15 5G screen.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Samsung_F15_5G_screen.jpg",
+  "author": "CSMention269",
+  "license": "CC BY-SA 4.0",
+  "matched": "Samsung Galaxy F15 5G"
+ },
+ {
+  "type": "product",
+  "slug": "samsung-galaxy-tab-s10-ultra",
+  "image": "/img/products/samsung-galaxy-tab-s10-ultra.png",
+  "file": "File:Tab S10 Ultra frontal image.png",
+  "source": "https://commons.wikimedia.org/wiki/File:Tab_S10_Ultra_frontal_image.png",
+  "author": "Hinothi1",
+  "license": "CC BY-SA 4.0",
+  "matched": "Samsung Galaxy Tab S10"
+ },
+ {
+  "type": "product",
+  "slug": "samsung-galaxy-tab-s9-fe",
+  "image": "/img/products/samsung-galaxy-tab-s9-fe.png",
+  "file": "File:Samsung Galaxy Tab S9.png",
+  "source": "https://commons.wikimedia.org/wiki/File:Samsung_Galaxy_Tab_S9.png",
+  "author": "AnVuong1222004 (11)",
+  "license": "CC BY-SA 4.0",
+  "matched": "Samsung Galaxy Tab S9"
+ },
+ {
+  "type": "product",
+  "slug": "samsung-galaxy-watch-fe",
+  "image": "/img/products/samsung-galaxy-watch-fe.jpg",
+  "file": "File:SAMSUNG Galaxy Watch.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:SAMSUNG_Galaxy_Watch.jpg",
+  "author": "Ka Kit Pang",
+  "license": "Public domain",
+  "matched": "Samsung Galaxy Watch series"
+ },
+ {
+  "type": "product",
+  "slug": "samsung-galaxy-buds-fe",
+  "image": "/img/products/samsung-galaxy-buds-fe.jpg",
+  "file": "File:Samsung Galaxy buds.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Samsung_Galaxy_buds.jpg",
+  "author": "Kārlis Dambrāns",
+  "license": "CC BY 2.0",
+  "matched": "Samsung Galaxy Buds"
+ },
+ {
+  "type": "product",
+  "slug": "xiaomi-redmi-xiaomi-14t-pro",
+  "image": "/img/products/xiaomi-redmi-xiaomi-14t-pro.jpg",
+  "file": "File:Xiaomi 14T Pro and Xiaomi 14T at the Ayala Malls Central Bloc (2025-01-09).jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Xiaomi_14T_Pro_and_Xiaomi_14T_at_the_Ayala_Malls_Central_Bloc_(2025-01-09).jpg",
+  "author": "Wide Awake!",
+  "license": "CC BY 4.0",
+  "matched": "Xiaomi 14T"
+ },
+ {
+  "type": "product",
+  "slug": "xiaomi-redmi-xiaomi-14t",
+  "image": "/img/products/xiaomi-redmi-xiaomi-14t.jpg",
+  "file": "File:Xiaomi 14T Pro and Xiaomi 14T at the Ayala Malls Central Bloc (2025-01-09).jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Xiaomi_14T_Pro_and_Xiaomi_14T_at_the_Ayala_Malls_Central_Bloc_(2025-01-09).jpg",
+  "author": "Wide Awake!",
+  "license": "CC BY 4.0",
+  "matched": "Xiaomi 14T"
+ },
+ {
+  "type": "product",
+  "slug": "xiaomi-redmi-xiaomi-14-civi",
+  "image": "/img/products/xiaomi-redmi-xiaomi-14-civi.jpg",
+  "file": "File:23116PN5BC.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:23116PN5BC.jpg",
+  "author": "HualinXMN",
+  "license": "CC BY-SA 4.0",
+  "matched": "Xiaomi 14"
+ },
+ {
+  "type": "product",
+  "slug": "xiaomi-redmi-redmi-13-5g",
+  "image": "/img/products/xiaomi-redmi-redmi-13-5g.jpg",
+  "file": "File:Redmi 13 Product photography 05.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Redmi_13_Product_photography_05.jpg",
+  "author": "Wasiul Bahar",
+  "license": "CC BY-SA 4.0",
+  "matched": "Redmi 13"
+ },
+ {
+  "type": "product",
+  "slug": "xiaomi-redmi-xiaomi-pad-6",
+  "image": "/img/products/xiaomi-redmi-xiaomi-pad-6.jpg",
+  "file": "File:Xiaomi Pad 6 display.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Xiaomi_Pad_6_display.jpg",
+  "author": "Myrat",
+  "license": "CC0",
+  "matched": "Xiaomi Pad 6"
+ },
+ {
+  "type": "product",
+  "slug": "xiaomi-redmi-redmi-pad-pro",
+  "image": "/img/products/xiaomi-redmi-redmi-pad-pro.jpg",
+  "file": "File:Redmi Pad Pro.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Redmi_Pad_Pro.jpg",
+  "author": "茅野ふたば",
+  "license": "CC BY-SA 4.0",
+  "matched": "Redmi Pad Pro"
+ },
+ {
+  "type": "product",
+  "slug": "oneplus-oneplus-13",
+  "image": "/img/products/oneplus-oneplus-13.jpg",
+  "file": "File:OnePlus 13 back.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:OnePlus_13_back.jpg",
+  "author": "Maksdroider",
+  "license": "CC BY-SA 4.0",
+  "matched": "OnePlus 13"
+ },
+ {
+  "type": "product",
+  "slug": "oneplus-oneplus-13r",
+  "image": "/img/products/oneplus-oneplus-13r.jpg",
+  "file": "File:OnePlus 13R front.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:OnePlus_13R_front.jpg",
+  "author": "Maksdroider",
+  "license": "CC BY-SA 4.0",
+  "matched": "OnePlus 13R"
+ },
+ {
+  "type": "product",
+  "slug": "oneplus-oneplus-12r",
+  "image": "/img/products/oneplus-oneplus-12r.jpg",
+  "file": "File:OnePlus Ace 3 Black.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:OnePlus_Ace_3_Black.jpg",
+  "author": "X-SHLIED",
+  "license": "CC BY-SA 4.0",
+  "matched": "OnePlus 12R"
+ },
+ {
+  "type": "product",
+  "slug": "google-pixel-9-pro-fold",
+  "image": "/img/products/google-pixel-9-pro-fold.png",
+  "file": "File:Google Pixel 9 Pro Fold (Porcelain) unfolded.svg",
+  "source": "https://commons.wikimedia.org/wiki/File:Google_Pixel_9_Pro_Fold_(Porcelain)_unfolded.svg",
+  "author": "Mliu92",
+  "license": "CC BY-SA 4.0",
+  "matched": "Pixel 9 Pro Fold"
+ },
+ {
+  "type": "product",
+  "slug": "google-pixel-8a",
+  "image": "/img/products/google-pixel-8a.png",
+  "file": "File:Google Pixel 8a front.svg",
+  "source": "https://commons.wikimedia.org/wiki/File:Google_Pixel_8a_front.svg",
+  "author": "DM115Wiki",
+  "license": "CC BY-SA 4.0",
+  "matched": "Pixel 8a"
+ },
+ {
+  "type": "product",
+  "slug": "google-pixel-watch-3-45mm",
+  "image": "/img/products/google-pixel-watch-3-45mm.png",
+  "file": "File:Google Pixel Watch 3-41 (Champagne Gold + Hazel).svg",
+  "source": "https://commons.wikimedia.org/wiki/File:Google_Pixel_Watch_3-41_(Champagne_Gold_%2B_Hazel).svg",
+  "author": "Mliu92",
+  "license": "CC BY-SA 4.0",
+  "matched": "Pixel Watch 3"
+ },
+ {
+  "type": "product",
+  "slug": "asus-asus-rog-ally-x",
+  "image": "/img/products/asus-asus-rog-ally-x.jpg",
+  "file": "File:ROG ALLY - 11.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:ROG_ALLY_-_11.jpg",
+  "author": "KKPCW (Kyu3)",
+  "license": "CC BY-SA 4.0",
+  "matched": "Asus ROG Ally"
+ },
+ {
+  "type": "product",
+  "slug": "microsoft-xbox-series-x",
+  "image": "/img/products/microsoft-xbox-series-x.png",
+  "file": "File:Xbox Series X S color.svg",
+  "source": "https://commons.wikimedia.org/wiki/File:Xbox_Series_X_S_color.svg",
+  "author": "Microsoft",
+  "license": "Public domain",
+  "matched": "Xbox Series X and Series S"
+ },
+ {
+  "type": "product",
+  "slug": "microsoft-xbox-series-s",
+  "image": "/img/products/microsoft-xbox-series-s.png",
+  "file": "File:Xbox Series X S color.svg",
+  "source": "https://commons.wikimedia.org/wiki/File:Xbox_Series_X_S_color.svg",
+  "author": "Microsoft",
+  "license": "Public domain",
+  "matched": "Xbox Series X and Series S"
+ },
+ {
+  "type": "product",
+  "slug": "microsoft-xbox-series-x-digital",
+  "image": "/img/products/microsoft-xbox-series-x-digital.png",
+  "file": "File:Xbox Series X S color.svg",
+  "source": "https://commons.wikimedia.org/wiki/File:Xbox_Series_X_S_color.svg",
+  "author": "Microsoft",
+  "license": "Public domain",
+  "matched": "Xbox Series X and Series S"
+ },
+ {
+  "type": "product",
+  "slug": "sony-zv-e10-ii-body",
+  "image": "/img/products/sony-zv-e10-ii-body.jpg",
+  "file": "File:Sony ZV-E10 Mark II.tiff",
+  "source": "https://commons.wikimedia.org/wiki/File:Sony_ZV-E10_Mark_II.tiff",
+  "author": "PJ",
+  "license": "CC BY 4.0",
+  "matched": "Sony ZV-E10 II"
+ },
+ {
+  "type": "product",
+  "slug": "sony-playstation-5-slim-disc",
+  "image": "/img/products/sony-playstation-5-slim-disc.png",
+  "file": "File:Black and white Playstation 5 base edition with controller.png",
+  "source": "https://commons.wikimedia.org/wiki/File:Black_and_white_Playstation_5_base_edition_with_controller.png",
+  "author": "Howardcorn33",
+  "license": "CC0",
+  "matched": "PlayStation 5"
+ },
+ {
+  "type": "product",
+  "slug": "sony-playstation-5-slim-digital",
+  "image": "/img/products/sony-playstation-5-slim-digital.png",
+  "file": "File:Black and white Playstation 5 base edition with controller.png",
+  "source": "https://commons.wikimedia.org/wiki/File:Black_and_white_Playstation_5_base_edition_with_controller.png",
+  "author": "Howardcorn33",
+  "license": "CC0",
+  "matched": "PlayStation 5"
+ },
+ {
+  "type": "product",
+  "slug": "sony-playstation-5-pro",
+  "image": "/img/products/sony-playstation-5-pro.png",
+  "file": "File:Black and white Playstation 5 base edition with controller.png",
+  "source": "https://commons.wikimedia.org/wiki/File:Black_and_white_Playstation_5_base_edition_with_controller.png",
+  "author": "Howardcorn33",
+  "license": "CC0",
+  "matched": "PlayStation 5"
+ },
+ {
+  "type": "product",
+  "slug": "canon-eos-r6-mark-ii-body",
+  "image": "/img/products/canon-eos-r6-mark-ii-body.jpg",
+  "file": "File:Canon EOS R6 Mark II - by Henry Söderlund (52546794891).jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Canon_EOS_R6_Mark_II_-_by_Henry_S%C3%B6derlund_(52546794891).jpg",
+  "author": "Henry Söderlund from Helsinki, Finland",
+  "license": "CC BY 2.0",
+  "matched": "Canon EOS R6 Mark II"
+ },
+ {
+  "type": "product",
+  "slug": "canon-eos-r8-body",
+  "image": "/img/products/canon-eos-r8-body.jpg",
+  "file": "File:Canon EOS R8 27 may 2023c.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Canon_EOS_R8_27_may_2023c.jpg",
+  "author": "昼落ち",
+  "license": "CC BY-SA 4.0",
+  "matched": "Canon EOS R8"
+ },
+ {
+  "type": "product",
+  "slug": "canon-eos-r10-body",
+  "image": "/img/products/canon-eos-r10-body.jpg",
+  "file": "File:Canon EOS R10.tif",
+  "source": "https://commons.wikimedia.org/wiki/File:Canon_EOS_R10.tif",
+  "author": "PJ",
+  "license": "CC BY 4.0",
+  "matched": "Canon EOS R10"
+ },
+ {
+  "type": "product",
+  "slug": "canon-powershot-g7-x-mark-iii",
+  "image": "/img/products/canon-powershot-g7-x-mark-iii.jpg",
+  "file": "File:Canon Powershot G7 X.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Canon_Powershot_G7_X.jpg",
+  "author": "GodeNehler",
+  "license": "CC BY-SA 4.0",
+  "matched": "Canon PowerShot G7 X"
+ },
+ {
+  "type": "product",
+  "slug": "nikon-coolpix-p1000",
+  "image": "/img/products/nikon-coolpix-p1000.jpg",
+  "file": "File:Nikon COOLPIX P1000.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Nikon_COOLPIX_P1000.jpg",
+  "author": "UBURobertoBH",
+  "license": "CC BY-SA 4.0",
+  "matched": "Nikon Coolpix P1000"
+ }
+]

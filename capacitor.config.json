@@ -1,0 +1,6 @@
+{
+  "appId": "in.ownora.app",
+  "appName": "OWNORA",
+  "webDir": "public",
+  "server": { "androidScheme": "https" }
+}

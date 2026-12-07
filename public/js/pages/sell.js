@@ -1,0 +1,31 @@
+import { api } from '../lib/api.js';
+import { html, raw, inr, title, $, $$, onSubmit, field, toast, debounce, esc, deviceArt } from '../lib/ui.js';
+import { go, state } from '../app.js';
+
+export async function sell({ query }) {
+  const q = (await api('/sell/questions')).questions;
+  let device = null; if (query.device) { try { device = await api(`/catalog/${query.device}`); } catch { /* ignore */ } }
+  return { title: 'Sell your old device', html: html`<section class="sec tight"><div class="container" style="max-width:980px">
+    <span class="eyebrow">Instant buyback</span><h1 style="font-size:2.3rem">Sell your old device in 3 steps</h1><p class="muted">Get an explainable quote instantly. Free doorstep pickup. Payment to your UPI after verification — you can still say no if the final price isn't right.</p>
+    <div class="grid" style="grid-template-columns:1fr 340px;align-items:start"><div class="col">
+      <div class="card" id="s1"><h3>1 · Find your device</h3><input id="dq" placeholder="Search model — e.g. iPhone 13, Galaxy S24, MacBook Air" aria-label="Search device" autocomplete="off"><div id="dres" class="col mt" role="listbox"></div><div id="chosen" class="mt">${device ? '' : ''}</div></div>
+      <div class="card" id="s2" hidden><h3>2 · Condition</h3><form id="qf" class="form">${q.map((x) => html`<div><b class="small">${x.label}</b><div class="opt mt">${x.options.map((o, i) => html`<label><input type="radio" name="${x.key}" value="${o}" required ${i === 0 ? '' : ''}><span>${title(o)}</span></label>`)}</div></div>`)}<button class="btn" type="submit">Get my quote</button></form></div>
+      <div class="card" id="s3" hidden><h3>3 · Pickup & payout</h3><form id="pf" class="form"><div data-error></div>
+        <div class="two">${field('Name', raw(`<input name="address.name" required value="${esc(state.user?.name || '')}">`))}${field('Phone', raw(`<input name="address.phone" required value="${esc(state.user?.phone || '')}" inputmode="tel">`))}</div>
+        ${field('Address', raw(`<input name="address.line1" required>`))}<div class="two">${field('City', raw(`<input name="address.city" required value="${esc(state.user?.city || '')}">`))}${field('PIN code', raw(`<input name="address.pincode" required maxlength="6" inputmode="numeric">`))}</div>
+        <div class="two">${field('Pickup date & time', raw(`<input type="datetime-local" name="slot" required>`))}${field('UPI ID for payment', raw(`<input name="upi" required placeholder="name@bank">`), 'Used only to pay you after verification')}</div>
+        <button class="btn lg" type="submit">${state.user ? 'Confirm sale request' : 'Sign in & confirm'}</button></form></div></div>
+    <aside class="card sticky-sum" id="quote"><h3>Your quote</h3><p class="muted small">Choose a device and answer the condition questions to see your price.</p></aside></div>
+    <div class="grid g3 mt2"><div class="card flat"><b>🔒 Safe &amp; private</b><p class="muted small mb0">Sign out of accounts and remove locks before pickup. We never ask for your passwords.</p></div><div class="card flat"><b>🧮 Explainable price</b><p class="muted small">Age, condition and accessories each change the price — shown step by step.</p></div><div class="card flat"><b>💸 Paid after verification</b><p class="muted small">If our check finds something different we'll re-quote — you can decline.</p></div></div></div></section>`,
+  mount(root) {
+    let chosen = null, quote = null; const min = new Date(Date.now() + 36e5); const pad = (n) => String(n).padStart(2, '0'); $('#pf [name=slot]', root).min = `${min.getFullYear()}-${pad(min.getMonth() + 1)}-${pad(min.getDate())}T${pad(min.getHours())}:${pad(min.getMinutes())}`;
+    const choose = (p) => { chosen = p; quote = null; $('#dres', root).innerHTML = ''; $('#dq', root).value = ''; $('#chosen', root).innerHTML = html`<div class="card flat flex"><div style="width:70px">${deviceArt(p.category)}</div><div><b>${p.brandName} ${p.name}</b><div class="muted small">Indicative MRP ${inr(p.mrp)}${p.launchYear ? ' · ' + p.launchYear : ''}</div></div></div>`.__raw; $('#s2', root).hidden = false; $('#s3', root).hidden = true; $('#quote', root).innerHTML = html`<h3>Your quote</h3><p class="muted small">Answer the condition questions to see your price.</p>`.__raw; };
+    const search = debounce(async (v) => { if (v.length < 2) { $('#dres', root).innerHTML = ''; return; } const r = await api('/catalog/suggest', { query: { q: v } }).catch(() => ({ items: [] })); const list = await Promise.all(r.items.map((i) => i)); $('#dres', root).innerHTML = list.length ? list.map((p) => `<button type="button" class="chip" style="text-align:left" data-slug="${esc(p.slug)}">${esc(p.brandName)} ${esc(p.name)} <span class="muted small">${inr(p.mrp)}</span></button>`).join('') : '<span class="muted small">No match. Only eligible phones, laptops, tablets, wearables, cameras, consoles, TVs and audio are accepted.</span>'; $$('[data-slug]', root).forEach((b) => b.addEventListener('click', async () => choose(await api(`/catalog/${b.dataset.slug}`)))); }, 250);
+    $('#dq', root).addEventListener('input', (e) => search(e.target.value.trim()));
+    if (query.device) api(`/catalog/${query.device}`).then(choose).catch(() => {});
+    onSubmit($('#qf', root), async (answers) => { quote = await api('/sell/quote', { method: 'POST', body: { catalogId: chosen.id, answers } }); quote.answers = answers;
+      $('#quote', root).innerHTML = html`<h3>Your quote</h3><div class="stat" style="color:var(--accent2)">${inr(quote.quote)}<small>Range ${inr(quote.low)} – ${inr(quote.high)}</small></div><ul class="timeline mt small">${quote.steps.map((s) => html`<li><b>${s.label}</b>${s.factor ? html` <span class="muted">× ${s.factor}</span>` : ''}<div class="muted">${inr(s.value)}</div></li>`)}</ul><p class="muted small">${quote.note}</p>`.__raw; $('#s3', root).hidden = false; $('#s3', root).scrollIntoView({ behavior: 'smooth' }); });
+    onSubmit($('#pf', root), async (d) => { if (!state.user) { sessionStorage.setItem('ownora.pendingSell', '1'); go('/login?next=/sell'); return; }
+      const r = await api('/sell/requests', { method: 'POST', body: { catalogId: chosen.id, answers: quote.answers, address: d.address, slot: new Date(d.slot).toISOString(), upi: d.upi } }); toast(`Request ${r.ticketNo} placed`); go('/dashboard/care'); });
+  } };
+}
